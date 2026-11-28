@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-28T07:44:31.350229",
-  "totalArticles": 784,
+  "generatedAt": "2026-11-28T19:24:13.683703",
+  "totalArticles": 1009,
   "categoryBreakdown": {
-    "General": 758,
-    "Gadgets": 16,
+    "General": 976,
+    "EV & Auto": 3,
+    "Gadgets": 22,
     "AI & Tech": 5,
-    "EV & Auto": 2,
     "Business & Policy": 2,
     "Hardware & Chips": 1
   },
   "topSources": {
-    "Dailymail": 135,
-    "Co": 124,
-    "Talksport": 97,
+    "Co": 165,
+    "Dailymail": 152,
+    "Talksport": 110,
+    "Yahoo": 98,
     "90min": 90,
-    "Theguardian": 60,
-    "Bulinews": 50,
-    "Yahoo": 49,
-    "Fourfourtwo": 48,
+    "Bulinews": 82,
+    "Theguardian": 69,
+    "Fourfourtwo": 59,
     "Marca": 45,
-    "Cbssports": 36
+    "Skysports": 40
   },
   "latestHeadlines": [
     {
-      "id": 784,
-      "title": "Ian Holloway SACKED by Swindon two days after trying to confront angry fans in feisty full-time scenes at Newport - with Premier League cult hero claiming club's training ground is haunted",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ian-holloway-sacked-by-swindon-two-days-after-trying-to-confront--784.html",
+      "id": 1009,
+      "title": "The Premier League's great shinpad scourge: How rise in footballers using 'sim card' size guards has left fans fuming and youngsters at risk of serious injury",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-premier-leagues-great-shinpad-scourge-how-rise-in-footballers-1009.html",
       "category": "General"
     },
     {
-      "id": 783,
-      "title": "Bayern Munich slammed as 'despicable' and accused of 'co-ordinated' plot to undermine Jamal Musiala after club chief questioned star's contract due to his health challenges - with Jude Bellingham, Michael Olise and Rio Ferdinand backing the youngster",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bayern-munich-slammed-as-despicable-and-accused-of-co-ordinated-p-783.html",
+      "id": 1008,
+      "title": "Ipswich level again vs Villa in Saturday night cracker LIVE!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ipswich-level-again-vs-villa-in-saturday-night-cracker-live-1008.html",
       "category": "General"
     },
     {
-      "id": 782,
-      "title": "Chelsea's slump in form unpacked: The stars who badly need to step up from Emi Martinez to Cole Palmer, what defensive horror shows mean for Xabi Alonso's job security - and the players in line to leave in January",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/chelseas-slump-in-form-unpacked-the-stars-who-badly-need-to-step--782.html",
+      "id": 1007,
+      "title": "Tech Report: Wrexham extend unbeaten run by beating Pompey",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-wrexham-extend-unbeaten-run-by-beating-pompey-1007.html",
       "category": "General"
     },
     {
-      "id": 781,
-      "title": "The World Cup RETURNS to America! FIFA announces 2031 tournament hosts after historic four-country bid",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-world-cup-returns-to-america-fifa-announces-2031-tournament-h-781.html",
+      "id": 1006,
+      "title": "🚨 Elche-Atlético Madrid XIs: full-strength sides plus Hjulmand!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/elche-atltico-madrid-xis-full-strength-sides-plus-hjulmand-1006.html",
       "category": "General"
     },
     {
-      "id": 780,
-      "title": "Frick promises his Dons will maintain their positive approach and go on the attack in Ibrox clash",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/frick-promises-his-dons-will-maintain-their-positive-approach-and-780.html",
+      "id": 1005,
+      "title": "Industry News: Tactical evolution in the Bundesliga: Why German football remains Europe’s premier coaching laboratory",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-tactical-evolution-in-the-bundesliga-why-german-foo-1005.html",
       "category": "General"
     },
     {
-      "id": 779,
-      "title": "Celtic accept ticket reduction for Tynecastle despite fury of fans",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/celtic-accept-ticket-reduction-for-tynecastle-despite-fury-of-fan-779.html",
+      "id": 1004,
+      "title": "Parker gets first West Ham win to end winless run vs Stoke",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/parker-gets-first-west-ham-win-to-end-winless-run-vs-stoke-1004.html",
       "category": "General"
     },
     {
-      "id": 778,
-      "title": "McInnes believes Cup final incentive will fuel Rangers in vital run of fixtures",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mcinnes-believes-cup-final-incentive-will-fuel-rangers-in-vital-r-778.html",
+      "id": 1003,
+      "title": "After bizarre red card, Bayern Munich slip up, Dortmund could pull clear",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/after-bizarre-red-card-bayern-munich-slip-up-dortmund-could-pull--1003.html",
       "category": "General"
     },
     {
-      "id": 777,
-      "title": "Scotland's World Cup prize must not become a missed opportunity",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/scotlands-world-cup-prize-must-not-become-a-missed-opportunity-777.html",
+      "id": 1002,
+      "title": "Hoops hero Duran keen to repay 'incredible' Celtic supporters",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hoops-hero-duran-keen-to-repay-incredible-celtic-supporters-1002.html",
       "category": "General"
     },
     {
-      "id": 776,
-      "title": "Kevin De Bruyne insists potential punishment over Man City's guilty verdict will not tarnish his old club's achievements under Pep Guardiola - or diminish his 'love' for the owners",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/kevin-de-bruyne-insists-potential-punishment-over-man-citys-guilt-776.html",
+      "id": 1001,
+      "title": "Bayern-linked Mohya frustrated with Gladbach's \"bitter draw\" in Bremen as Schröder backs Blessin",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bayern-linked-mohya-frustrated-with-gladbachs-bitter-draw-in-brem-1001.html",
       "category": "General"
     },
     {
-      "id": 775,
-      "title": "Paul Scholes says 'rabbit in headlights' Leny Yoro is not 'Premier League level' - as Nicky Butt claims this Man United side are the 'most unathletic team' in their history with only THREE players able to run at Anfield",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/paul-scholes-says-rabbit-in-headlights-leny-yoro-is-not-premier-l-775.html",
+      "id": 1000,
+      "title": "Latest Update: PLAYER RATINGS | Hamburg 0-0 Bayern Munich – Bundesliga champions drop more points as Joshua Kimmich sees red",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-player-ratings-hamburg-0-0-bayern-munich-bundesliga-1000.html",
       "category": "General"
     }
   ]
