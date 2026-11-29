@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-28T19:24:13.683703",
-  "totalArticles": 1009,
+  "generatedAt": "2026-11-29T04:48:33.649137",
+  "totalArticles": 1133,
   "categoryBreakdown": {
-    "General": 976,
+    "General": 1098,
+    "Gadgets": 24,
     "EV & Auto": 3,
-    "Gadgets": 22,
     "AI & Tech": 5,
     "Business & Policy": 2,
     "Hardware & Chips": 1
   },
   "topSources": {
-    "Co": 165,
-    "Dailymail": 152,
-    "Talksport": 110,
-    "Yahoo": 98,
+    "Co": 191,
+    "Dailymail": 160,
+    "Yahoo": 147,
+    "Talksport": 115,
     "90min": 90,
-    "Bulinews": 82,
-    "Theguardian": 69,
+    "Bulinews": 87,
+    "Theguardian": 72,
     "Fourfourtwo": 59,
-    "Marca": 45,
-    "Skysports": 40
+    "Skysports": 57,
+    "Football-italia": 49
   },
   "latestHeadlines": [
     {
-      "id": 1009,
-      "title": "The Premier League's great shinpad scourge: How rise in footballers using 'sim card' size guards has left fans fuming and youngsters at risk of serious injury",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-premier-leagues-great-shinpad-scourge-how-rise-in-footballers-1009.html",
+      "id": 1142,
+      "title": "Tech Report: Ballymena hold on to see off Cliftonville",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-ballymena-hold-on-to-see-off-cliftonville-1142.html",
       "category": "General"
     },
     {
-      "id": 1008,
-      "title": "Ipswich level again vs Villa in Saturday night cracker LIVE!",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ipswich-level-again-vs-villa-in-saturday-night-cracker-live-1008.html",
+      "id": 1141,
+      "title": "Miron Muslic tears into Schalke players after 8-1 humiliation: &#8220;We are not Bundesliga worthy!&#8221;",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/miron-muslic-tears-into-schalke-players-after-8-1-humiliation-822-1141.html",
       "category": "General"
     },
     {
-      "id": 1007,
-      "title": "Tech Report: Wrexham extend unbeaten run by beating Pompey",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-wrexham-extend-unbeaten-run-by-beating-pompey-1007.html",
+      "id": 1140,
+      "title": "Arsenal Are In The Running To Land This Talented Winger: Good Option For Arteta?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-are-in-the-running-to-land-this-talented-winger-good-opti-1140.html",
       "category": "General"
     },
     {
-      "id": 1006,
-      "title": "🚨 Elche-Atlético Madrid XIs: full-strength sides plus Hjulmand!",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/elche-atltico-madrid-xis-full-strength-sides-plus-hjulmand-1006.html",
+      "id": 1139,
+      "title": "Tottenham star Sandro Tonali looks back on special connection with Milan",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tottenham-star-sandro-tonali-looks-back-on-special-connection-wit-1139.html",
       "category": "General"
     },
     {
-      "id": 1005,
-      "title": "Industry News: Tactical evolution in the Bundesliga: Why German football remains Europe’s premier coaching laboratory",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-tactical-evolution-in-the-bundesliga-why-german-foo-1005.html",
+      "id": 1138,
+      "title": "Blues benefit as Coleraine and Larne falter",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/blues-benefit-as-coleraine-and-larne-falter-1138.html",
       "category": "General"
     },
     {
-      "id": 1004,
-      "title": "Parker gets first West Ham win to end winless run vs Stoke",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/parker-gets-first-west-ham-win-to-end-winless-run-vs-stoke-1004.html",
+      "id": 1137,
+      "title": "Championship too close to call, Royals flush - Aaron McLean's EFL takeaways",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/championship-too-close-to-call-royals-flush-aaron-mcleans-efl-tak-1137.html",
       "category": "General"
     },
     {
-      "id": 1003,
-      "title": "After bizarre red card, Bayern Munich slip up, Dortmund could pull clear",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/after-bizarre-red-card-bayern-munich-slip-up-dortmund-could-pull--1003.html",
+      "id": 1136,
+      "title": "Latest Update: Liverpool Are Keeping A Keen Eye On This Newcastle United Left-Back: Should Iraola Go For Him?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-liverpool-are-keeping-a-keen-eye-on-this-newcastle--1136.html",
       "category": "General"
     },
     {
-      "id": 1002,
-      "title": "Hoops hero Duran keen to repay 'incredible' Celtic supporters",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hoops-hero-duran-keen-to-repay-incredible-celtic-supporters-1002.html",
+      "id": 1135,
+      "title": "Aston Villa Want To Terminate Loan For Chelsea Winger",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aston-villa-want-to-terminate-loan-for-chelsea-winger-1135.html",
       "category": "General"
     },
     {
-      "id": 1001,
-      "title": "Bayern-linked Mohya frustrated with Gladbach's \"bitter draw\" in Bremen as Schröder backs Blessin",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bayern-linked-mohya-frustrated-with-gladbachs-bitter-draw-in-brem-1001.html",
+      "id": 1134,
+      "title": "Sandro Tonali urges Tottenham to become the team to beat in England",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/sandro-tonali-urges-tottenham-to-become-the-team-to-beat-in-engla-1134.html",
       "category": "General"
     },
     {
-      "id": 1000,
-      "title": "Latest Update: PLAYER RATINGS | Hamburg 0-0 Bayern Munich – Bundesliga champions drop more points as Joshua Kimmich sees red",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-player-ratings-hamburg-0-0-bayern-munich-bundesliga-1000.html",
+      "id": 1133,
+      "title": "Industry News: 🚨 XIs confirmed: El Tri play for a direct World Cup spot in Mansfield",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-xis-confirmed-el-tri-play-for-a-direct-world-cup-sp-1133.html",
       "category": "General"
     }
   ]
