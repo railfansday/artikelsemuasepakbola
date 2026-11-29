@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-29T14:50:02.229486",
-  "totalArticles": 1242,
+  "generatedAt": "2026-11-29T23:34:35.828462",
+  "totalArticles": 1379,
   "categoryBreakdown": {
-    "General": 1196,
-    "Gadgets": 36,
+    "General": 1330,
+    "Gadgets": 40,
+    "AI & Tech": 4,
     "EV & Auto": 3,
-    "AI & Tech": 5,
     "Business & Policy": 1,
     "Hardware & Chips": 1
   },
   "topSources": {
-    "Co": 192,
-    "Yahoo": 191,
-    "Dailymail": 165,
-    "Talksport": 121,
-    "Bulinews": 103,
+    "Yahoo": 231,
+    "Co": 218,
+    "Dailymail": 183,
+    "Talksport": 134,
+    "Bulinews": 116,
     "90min": 90,
-    "Fourfourtwo": 71,
-    "Skysports": 67,
-    "Theguardian": 66,
-    "Football-italia": 64
+    "Skysports": 78,
+    "Football-italia": 75,
+    "Theguardian": 72,
+    "Fourfourtwo": 71
   },
   "latestHeadlines": [
     {
-      "id": 1384,
-      "title": "Tech Report: 🚨 Valencia-Osasuna: confirmed line-ups at Mestalla",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-valencia-osasuna-confirmed-line-ups-at-mestalla-1384.html",
+      "id": 1763,
+      "title": "Germany star Manuel Neuer, 40, hit with cheating claims as estranged wife suggests goalkeeper was unfaithful while she was pregnant - as he grows closer to physio, 23",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/germany-star-manuel-neuer-40-hit-with-cheating-claims-as-estrange-1763.html",
       "category": "General"
     },
     {
-      "id": 1383,
-      "title": "Once a legendary captain at Manchester City, Vincent Kompany is now catching the eye of his former boss at the Etihad Stadium through his work as Bayern Munich's current manager.",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/once-a-legendary-captain-at-manchester-city-vincent-kompany-is-no-1383.html",
+      "id": 1762,
+      "title": "Breaking: Shocking moment referee PUNCHES footballer and sends off four players in wild brawl after Bolivian Cup Final",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-shocking-moment-referee-punches-footballer-and-sends-off-1762.html",
       "category": "General"
     },
     {
-      "id": 1382,
-      "title": "Wilshere & Ramsey react after their teams draw with each other",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/wilshere-ramsey-react-after-their-teams-draw-with-each-other-1382.html",
+      "id": 1761,
+      "title": "Colin Farrell fights back tears after receiving 'family heirloom' gift of his late football star father and uncle",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/colin-farrell-fights-back-tears-after-receiving-family-heirloom-g-1761.html",
       "category": "General"
     },
     {
-      "id": 1381,
-      "title": "Breaking: Sky Bet free bet offer: 60/1 on a goal to be scored in Arsenal v Man City",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-sky-bet-free-bet-offer-601-on-a-goal-to-be-scored-in-ars-1381.html",
+      "id": 1760,
+      "title": "Bruno Fernandes is STAYING at Man United - for now! Red Devils trigger 12-month extension clause to prevent losing captain for free - as he weighs up long-term deal",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bruno-fernandes-is-staying-at-man-united-for-now-red-devils-trigg-1760.html",
       "category": "General"
     },
     {
-      "id": 1380,
-      "title": "Zambrotta: ‘Como favourites against Juventus, Italian players not used to difficult games’",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/zambrotta-como-favourites-against-juventus-italian-players-not-us-1380.html",
+      "id": 1759,
+      "title": "Tech Report: 'He will be at Real Madrid within 18 months: Gary Neville makes bold Erling Haaland prediction as pundit claims 'the mood has changed at Man City' after charges verdict",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-he-will-be-at-real-madrid-within-18-months-gary-nevil-1759.html",
       "category": "General"
     },
     {
-      "id": 1379,
-      "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-keeper-raya-awaits-medical-clearance-to-face-man-city-1379.html",
+      "id": 1758,
+      "title": "Mauricio Pochettino denies claims he is 'TOO NICE' to manage Man United - after Jamie Redknapp accused him of going soft with bracelets, high-fives, and a fancy haircut",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mauricio-pochettino-denies-claims-he-is-too-nice-to-manage-man-un-1758.html",
       "category": "General"
     },
     {
-      "id": 1378,
-      "title": "Bristol Rovers sack Evans after latest home defeat",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bristol-rovers-sack-evans-after-latest-home-defeat-1378.html",
+      "id": 1757,
+      "title": "Tech Report: Nottingham Forest vs Chelsea - Premier League: RECAP as Blues are beaten AGAIN to heap misery on Alonso",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-nottingham-forest-vs-chelsea-premier-league-recap-as--1757.html",
       "category": "General"
     },
     {
-      "id": 1377,
-      "title": "Latest Update: Barcelona yet to make firm decision on 18-year-old winger&#8217;s future as European interest grows",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-barcelona-yet-to-make-firm-decision-on-18-year-old--1377.html",
+      "id": 1756,
+      "title": "David Raya MISSES training ahead of Arsenal's crunch clash with Man City in blow for Mikel Arteta",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/david-raya-misses-training-ahead-of-arsenals-crunch-clash-with-ma-1756.html",
       "category": "General"
     },
     {
-      "id": 1376,
-      "title": "The worrying numbers behind Real Madrid’s defeats this season",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-worrying-numbers-behind-real-madrids-defeats-this-season-1376.html",
+      "id": 1755,
+      "title": "Latest Update: West Ham United In Six-Club Race For Nigerian Defender: Should They Go For Him?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-west-ham-united-in-six-club-race-for-nigerian-defen-1755.html",
       "category": "General"
     },
     {
-      "id": 1375,
-      "title": "Industry News: From England: Arsenal show interest in Wesley and Lulli",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-from-england-arsenal-show-interest-in-wesley-and-lu-1375.html",
+      "id": 1754,
+      "title": "Breaking: Emmanuel Longelo is proving why he's the best left-back in Scotland, so why were Celtic not tempted to make a move?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-emmanuel-longelo-is-proving-why-hes-the-best-left-back-i-1754.html",
       "category": "General"
     }
   ]
