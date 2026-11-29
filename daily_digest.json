@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-29T04:48:33.649137",
-  "totalArticles": 1133,
+  "generatedAt": "2026-11-29T14:50:02.229486",
+  "totalArticles": 1242,
   "categoryBreakdown": {
-    "General": 1098,
-    "Gadgets": 24,
+    "General": 1196,
+    "Gadgets": 36,
     "EV & Auto": 3,
     "AI & Tech": 5,
-    "Business & Policy": 2,
+    "Business & Policy": 1,
     "Hardware & Chips": 1
   },
   "topSources": {
-    "Co": 191,
-    "Dailymail": 160,
-    "Yahoo": 147,
-    "Talksport": 115,
+    "Co": 192,
+    "Yahoo": 191,
+    "Dailymail": 165,
+    "Talksport": 121,
+    "Bulinews": 103,
     "90min": 90,
-    "Bulinews": 87,
-    "Theguardian": 72,
-    "Fourfourtwo": 59,
-    "Skysports": 57,
-    "Football-italia": 49
+    "Fourfourtwo": 71,
+    "Skysports": 67,
+    "Theguardian": 66,
+    "Football-italia": 64
   },
   "latestHeadlines": [
     {
-      "id": 1142,
-      "title": "Tech Report: Ballymena hold on to see off Cliftonville",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-ballymena-hold-on-to-see-off-cliftonville-1142.html",
+      "id": 1384,
+      "title": "Tech Report: 🚨 Valencia-Osasuna: confirmed line-ups at Mestalla",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-valencia-osasuna-confirmed-line-ups-at-mestalla-1384.html",
       "category": "General"
     },
     {
-      "id": 1141,
-      "title": "Miron Muslic tears into Schalke players after 8-1 humiliation: &#8220;We are not Bundesliga worthy!&#8221;",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/miron-muslic-tears-into-schalke-players-after-8-1-humiliation-822-1141.html",
+      "id": 1383,
+      "title": "Once a legendary captain at Manchester City, Vincent Kompany is now catching the eye of his former boss at the Etihad Stadium through his work as Bayern Munich's current manager.",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/once-a-legendary-captain-at-manchester-city-vincent-kompany-is-no-1383.html",
       "category": "General"
     },
     {
-      "id": 1140,
-      "title": "Arsenal Are In The Running To Land This Talented Winger: Good Option For Arteta?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-are-in-the-running-to-land-this-talented-winger-good-opti-1140.html",
+      "id": 1382,
+      "title": "Wilshere & Ramsey react after their teams draw with each other",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/wilshere-ramsey-react-after-their-teams-draw-with-each-other-1382.html",
       "category": "General"
     },
     {
-      "id": 1139,
-      "title": "Tottenham star Sandro Tonali looks back on special connection with Milan",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tottenham-star-sandro-tonali-looks-back-on-special-connection-wit-1139.html",
+      "id": 1381,
+      "title": "Breaking: Sky Bet free bet offer: 60/1 on a goal to be scored in Arsenal v Man City",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-sky-bet-free-bet-offer-601-on-a-goal-to-be-scored-in-ars-1381.html",
       "category": "General"
     },
     {
-      "id": 1138,
-      "title": "Blues benefit as Coleraine and Larne falter",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/blues-benefit-as-coleraine-and-larne-falter-1138.html",
+      "id": 1380,
+      "title": "Zambrotta: ‘Como favourites against Juventus, Italian players not used to difficult games’",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/zambrotta-como-favourites-against-juventus-italian-players-not-us-1380.html",
       "category": "General"
     },
     {
-      "id": 1137,
-      "title": "Championship too close to call, Royals flush - Aaron McLean's EFL takeaways",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/championship-too-close-to-call-royals-flush-aaron-mcleans-efl-tak-1137.html",
+      "id": 1379,
+      "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-keeper-raya-awaits-medical-clearance-to-face-man-city-1379.html",
       "category": "General"
     },
     {
-      "id": 1136,
-      "title": "Latest Update: Liverpool Are Keeping A Keen Eye On This Newcastle United Left-Back: Should Iraola Go For Him?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-liverpool-are-keeping-a-keen-eye-on-this-newcastle--1136.html",
+      "id": 1378,
+      "title": "Bristol Rovers sack Evans after latest home defeat",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bristol-rovers-sack-evans-after-latest-home-defeat-1378.html",
       "category": "General"
     },
     {
-      "id": 1135,
-      "title": "Aston Villa Want To Terminate Loan For Chelsea Winger",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aston-villa-want-to-terminate-loan-for-chelsea-winger-1135.html",
+      "id": 1377,
+      "title": "Latest Update: Barcelona yet to make firm decision on 18-year-old winger&#8217;s future as European interest grows",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-barcelona-yet-to-make-firm-decision-on-18-year-old--1377.html",
       "category": "General"
     },
     {
-      "id": 1134,
-      "title": "Sandro Tonali urges Tottenham to become the team to beat in England",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/sandro-tonali-urges-tottenham-to-become-the-team-to-beat-in-engla-1134.html",
+      "id": 1376,
+      "title": "The worrying numbers behind Real Madrid’s defeats this season",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-worrying-numbers-behind-real-madrids-defeats-this-season-1376.html",
       "category": "General"
     },
     {
-      "id": 1133,
-      "title": "Industry News: 🚨 XIs confirmed: El Tri play for a direct World Cup spot in Mansfield",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-xis-confirmed-el-tri-play-for-a-direct-world-cup-sp-1133.html",
+      "id": 1375,
+      "title": "Industry News: From England: Arsenal show interest in Wesley and Lulli",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-from-england-arsenal-show-interest-in-wesley-and-lu-1375.html",
       "category": "General"
     }
   ]
