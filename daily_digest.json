@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-29T23:34:35.828462",
-  "totalArticles": 1379,
+  "generatedAt": "2026-11-30T05:23:59.623399",
+  "totalArticles": 1193,
   "categoryBreakdown": {
-    "General": 1330,
-    "Gadgets": 40,
+    "General": 1150,
     "AI & Tech": 4,
     "EV & Auto": 3,
     "Business & Policy": 1,
-    "Hardware & Chips": 1
+    "Hardware & Chips": 1,
+    "Gadgets": 34
   },
   "topSources": {
-    "Yahoo": 231,
-    "Co": 218,
-    "Dailymail": 183,
-    "Talksport": 134,
-    "Bulinews": 116,
+    "Co": 216,
+    "Yahoo": 201,
+    "Dailymail": 160,
+    "Talksport": 100,
     "90min": 90,
-    "Skysports": 78,
-    "Football-italia": 75,
-    "Theguardian": 72,
-    "Fourfourtwo": 71
+    "Theguardian": 73,
+    "Skysports": 72,
+    "Bulinews": 68,
+    "Football-italia": 63,
+    "Fourfourtwo": 51
   },
   "latestHeadlines": [
     {
-      "id": 1763,
-      "title": "Germany star Manuel Neuer, 40, hit with cheating claims as estranged wife suggests goalkeeper was unfaithful while she was pregnant - as he grows closer to physio, 23",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/germany-star-manuel-neuer-40-hit-with-cheating-claims-as-estrange-1763.html",
+      "id": 1956,
+      "title": "Arsenal's silent flaw of switching off could bite them hard against Europe's best - it's not sustainable and they were made to pay again in Borussia Dortmund draw, writes ISAAN KHAN",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenals-silent-flaw-of-switching-off-could-bite-them-hard-agains-1956.html",
       "category": "General"
     },
     {
-      "id": 1762,
-      "title": "Breaking: Shocking moment referee PUNCHES footballer and sends off four players in wild brawl after Bolivian Cup Final",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-shocking-moment-referee-punches-footballer-and-sends-off-1762.html",
+      "id": 1955,
+      "title": "Tech Report: Rasmus Hojlund MOCKS Man City as ex-Man United star is caught telling fans there is 'one team in Manchester' after scoring for Napoli - despite his former club lying in the Premier League relegation zone!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-rasmus-hojlund-mocks-man-city-as-ex-man-united-star-i-1955.html",
       "category": "General"
     },
     {
-      "id": 1761,
-      "title": "Colin Farrell fights back tears after receiving 'family heirloom' gift of his late football star father and uncle",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/colin-farrell-fights-back-tears-after-receiving-family-heirloom-g-1761.html",
+      "id": 1954,
+      "title": "The eight players that should be on Man United's January list to turn season around - even with paltry £50m budget: From a goalscorer available for just £7m to star desperate to reunite with Mauricio Pochettino and a flying left back",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-eight-players-that-should-be-on-man-uniteds-january-list-to-t-1954.html",
       "category": "General"
     },
     {
-      "id": 1760,
-      "title": "Bruno Fernandes is STAYING at Man United - for now! Red Devils trigger 12-month extension clause to prevent losing captain for free - as he weighs up long-term deal",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bruno-fernandes-is-staying-at-man-united-for-now-red-devils-trigg-1760.html",
+      "id": 1953,
+      "title": "Man United FURIOUS with Howard Webb after he backed decision to send off Leny Yoro at Anfield: Club to take fight to Premier League as red card is OVERTURNED after appeal",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-furious-with-howard-webb-after-he-backed-decision-to-s-1953.html",
       "category": "General"
     },
     {
-      "id": 1759,
-      "title": "Tech Report: 'He will be at Real Madrid within 18 months: Gary Neville makes bold Erling Haaland prediction as pundit claims 'the mood has changed at Man City' after charges verdict",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-he-will-be-at-real-madrid-within-18-months-gary-nevil-1759.html",
+      "id": 1952,
+      "title": "Enzo Maresca is still searching for answers after Man City's draw with Napoli: There were glimpses of improvement but individual mistakes again proved their undoing, writes JACK GAUGHAN",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/enzo-maresca-is-still-searching-for-answers-after-man-citys-draw--1952.html",
       "category": "General"
     },
     {
-      "id": 1758,
-      "title": "Mauricio Pochettino denies claims he is 'TOO NICE' to manage Man United - after Jamie Redknapp accused him of going soft with bracelets, high-fives, and a fancy haircut",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mauricio-pochettino-denies-claims-he-is-too-nice-to-manage-man-un-1758.html",
+      "id": 1951,
+      "title": "Marching on together, Ao? Leeds look to tie down Tanaka to a new deal after shining this season - with Dominic Calvert-Lewin also in extension talks amid Man United interest",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/marching-on-together-ao-leeds-look-to-tie-down-tanaka-to-a-new-de-1951.html",
       "category": "General"
     },
     {
-      "id": 1757,
-      "title": "Tech Report: Nottingham Forest vs Chelsea - Premier League: RECAP as Blues are beaten AGAIN to heap misery on Alonso",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-nottingham-forest-vs-chelsea-premier-league-recap-as--1757.html",
+      "id": 1950,
+      "title": "Jude Bellingham scores 'the best goal of my life' as his stunning long-range volley helps Real Madrid come from behind to thump PSV Eindhoven 5-1 in the Champions League",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/jude-bellingham-scores-the-best-goal-of-my-life-as-his-stunning-l-1950.html",
       "category": "General"
     },
     {
-      "id": 1756,
-      "title": "David Raya MISSES training ahead of Arsenal's crunch clash with Man City in blow for Mikel Arteta",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/david-raya-misses-training-ahead-of-arsenals-crunch-clash-with-ma-1756.html",
+      "id": 1949,
+      "title": "THE BREAKDOWN: How Florian Wirtz suddenly became the most powerful creative force in the Premier League - from Andoni Iraola's perfect tactics to Liverpool's Bradley Barcola effect",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-breakdown-how-florian-wirtz-suddenly-became-the-most-powerful-1949.html",
       "category": "General"
     },
     {
-      "id": 1755,
-      "title": "Latest Update: West Ham United In Six-Club Race For Nigerian Defender: Should They Go For Him?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-west-ham-united-in-six-club-race-for-nigerian-defen-1755.html",
+      "id": 1948,
+      "title": "'You can't escape from it': Rasmus Hojlund opens up on the suffocating pressure of playing for Man United - and reveals Bruno Fernandes and Diogo Dalot are 'looking forward to change' under Mauricio Pochettino",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/you-cant-escape-from-it-rasmus-hojlund-opens-up-on-the-suffocatin-1948.html",
       "category": "General"
     },
     {
-      "id": 1754,
-      "title": "Breaking: Emmanuel Longelo is proving why he's the best left-back in Scotland, so why were Celtic not tempted to make a move?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-emmanuel-longelo-is-proving-why-hes-the-best-left-back-i-1754.html",
+      "id": 1947,
+      "title": "Trinity Rodman pulls out of USA roster for upcoming tournament just hours after shock split from Ben Shelton",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/trinity-rodman-pulls-out-of-usa-roster-for-upcoming-tournament-ju-1947.html",
       "category": "General"
     }
   ]
