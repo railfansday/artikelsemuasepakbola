@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-11-30T17:55:36.501716",
-  "totalArticles": 1265,
+  "generatedAt": "2026-12-01T08:14:50.003930",
+  "totalArticles": 1224,
   "categoryBreakdown": {
-    "General": 1217,
-    "Business & Policy": 3,
-    "Gadgets": 37,
-    "AI & Tech": 4,
-    "EV & Auto": 3,
+    "General": 1174,
+    "Gadgets": 34,
+    "Business & Policy": 8,
+    "AI & Tech": 5,
+    "EV & Auto": 2,
     "Hardware & Chips": 1
   },
   "topSources": {
-    "Co": 236,
-    "Yahoo": 216,
-    "Dailymail": 153,
-    "Talksport": 114,
+    "Co": 225,
+    "Yahoo": 198,
+    "Dailymail": 163,
+    "Talksport": 121,
     "90min": 90,
-    "Skysports": 78,
-    "Theguardian": 76,
-    "Bulinews": 73,
-    "Football-italia": 69,
-    "Fourfourtwo": 61
+    "Theguardian": 71,
+    "Skysports": 70,
+    "Fourfourtwo": 64,
+    "Football-italia": 61,
+    "Bulinews": 60
   },
   "latestHeadlines": [
     {
-      "id": 2221,
-      "title": "La Liga or Champions League next? Why Sánchez quitting excites Madrid 🏆",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/la-liga-or-champions-league-next-why-snchez-quitting-excites-madr-2221.html",
+      "id": 2445,
+      "title": "Breaking: The Premier League's great shinpad scourge: How rise in footballers using 'sim card' size guards has left fans fuming and youngsters at risk of serious injury",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-the-premier-leagues-great-shinpad-scourge-how-rise-in-fo-2445.html",
       "category": "General"
     },
     {
-      "id": 2220,
-      "title": "Mourinho demands urgent Bernabeu pitch improvements after Real Madrid defeat &#8211; report",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mourinho-demands-urgent-bernabeu-pitch-improvements-after-real-ma-2220.html",
+      "id": 2444,
+      "title": "Rebekah Vardy hits back at claim husband Jamie given 'day off' by Burnley boss - as he heads to watch former club Leicester instead",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rebekah-vardy-hits-back-at-claim-husband-jamie-given-day-off-by-b-2444.html",
+      "category": "Gadgets"
+    },
+    {
+      "id": 2443,
+      "title": "Ashley Cole holds talks with Bristol Rovers about managerial role as pressure grows on current boss Steve Evans amid dismal run",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ashley-cole-holds-talks-with-bristol-rovers-about-managerial-role-2443.html",
       "category": "General"
     },
     {
-      "id": 2219,
-      "title": "Breaking: Barcelona left frustrated by referee decisions against Deportivo; blame Real Madrid&#8217;s pressuring",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-barcelona-left-frustrated-by-referee-decisions-against-d-2219.html",
+      "id": 2442,
+      "title": "Hoops hero Duran keen to repay 'incredible' Celtic supporters",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hoops-hero-duran-keen-to-repay-incredible-celtic-supporters-2442.html",
       "category": "General"
     },
     {
-      "id": 2218,
-      "title": "Video: Juventus left without Cambiaso after 3-0 Como defeat",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/video-juventus-left-without-cambiaso-after-3-0-como-defeat-2218.html",
+      "id": 2441,
+      "title": "Will the real Hearts please stand up? Cut to pieces by Celtic, then destroyers of Dundee... you never know what you are going to get with Vrancken's side",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/will-the-real-hearts-please-stand-up-cut-to-pieces-by-celtic-then-2441.html",
       "category": "General"
     },
     {
-      "id": 2217,
-      "title": "Attempted murder investigation into Marseille violence",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/attempted-murder-investigation-into-marseille-violence-2217.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 2216,
-      "title": "Napoli identify Paris FC&#8217;s Patrick Zabi as replacement for Andre Frank Zambo-Anguissa",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/napoli-identify-paris-fc8217s-patrick-zabi-as-replacement-for-and-2216.html",
+      "id": 2440,
+      "title": "All aboard! Partick Thistle stars forced to take TRAIN to Elgin after coach trouble leaves Jags' travel plans derailed",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/all-aboard-partick-thistle-stars-forced-to-take-train-to-elgin-af-2440.html",
       "category": "General"
     },
     {
-      "id": 2215,
-      "title": "Tech Report: USWNT to face Canada, Japan, South Korea in renamed SheBelieves Cup ahead of 2027 Women's World Cup",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-uswnt-to-face-canada-japan-south-korea-in-renamed-she-2215.html",
+      "id": 2439,
+      "title": "Latest Update: Townsend badly needs another triumph at Twickenham to breathe fresh life into his reign",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-townsend-badly-needs-another-triumph-at-twickenham--2439.html",
       "category": "General"
     },
     {
-      "id": 2214,
-      "title": "Industry News: Mauricio Pochettino insists on say in transfer window as he offers warning to Man United",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-mauricio-pochettino-insists-on-say-in-transfer-wind-2214.html",
+      "id": 2438,
+      "title": "Rangers 2 Falkirk 1: It's chaos in Govan as Naderi puts Ibrox men top with stoppage time penalty",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-2-falkirk-1-its-chaos-in-govan-as-naderi-puts-ibrox-men-t-2438.html",
       "category": "General"
     },
     {
-      "id": 2213,
-      "title": "Mauricio Pochettino urges Man United fans to support players after ‘walk of shame’ in Brentford defeat",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mauricio-pochettino-urges-man-united-fans-to-support-players-afte-2213.html",
+      "id": 2437,
+      "title": "Lionel Messi and Inter Miami are dumped out of MLS Playoffs in the first round after conceding heartbreaking last minute goal",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/lionel-messi-and-inter-miami-are-dumped-out-of-mls-playoffs-in-th-2437.html",
       "category": "General"
     },
     {
-      "id": 2212,
-      "title": "Mikel Oyarzabal opens up on guiding Lamine Yamal &#8211; &#8220;I see more problems off the pitch than on it&#8221;",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mikel-oyarzabal-opens-up-on-guiding-lamine-yamal-8211-8220i-see-m-2212.html",
+      "id": 2436,
+      "title": "Breaking: MOTHERWELL 3 HIBERNIAN 0: Steelmen seize the moment to give Johansson a much-needed win",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-motherwell-3-hibernian-0-steelmen-seize-the-moment-to-gi-2436.html",
       "category": "General"
     }
   ]
