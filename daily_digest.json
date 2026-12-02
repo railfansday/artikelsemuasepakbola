@@ -1,86 +1,86 @@
 {
-  "generatedAt": "2026-12-01T08:14:50.003930",
-  "totalArticles": 1224,
+  "generatedAt": "2026-12-02T09:52:34.446768",
+  "totalArticles": 1361,
   "categoryBreakdown": {
-    "General": 1174,
-    "Gadgets": 34,
-    "Business & Policy": 8,
-    "AI & Tech": 5,
+    "General": 1305,
+    "AI & Tech": 6,
+    "Gadgets": 35,
+    "Business & Policy": 12,
     "EV & Auto": 2,
     "Hardware & Chips": 1
   },
   "topSources": {
-    "Co": 225,
-    "Yahoo": 198,
-    "Dailymail": 163,
-    "Talksport": 121,
+    "Co": 260,
+    "Yahoo": 199,
+    "Dailymail": 195,
+    "Talksport": 142,
     "90min": 90,
-    "Theguardian": 71,
-    "Skysports": 70,
-    "Fourfourtwo": 64,
-    "Football-italia": 61,
-    "Bulinews": 60
+    "Bulinews": 79,
+    "Theguardian": 79,
+    "Skysports": 74,
+    "Fourfourtwo": 68,
+    "Football-italia": 65
   },
   "latestHeadlines": [
     {
-      "id": 2445,
-      "title": "Breaking: The Premier League's great shinpad scourge: How rise in footballers using 'sim card' size guards has left fans fuming and youngsters at risk of serious injury",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-the-premier-leagues-great-shinpad-scourge-how-rise-in-fo-2445.html",
+      "id": 2806,
+      "title": "Arsenal vs Man City combined XI: FIVE of Enzo Maresca's under-performing stars make the cut as title rivals gear up for crunch clash at the Emirates",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-vs-man-city-combined-xi-five-of-enzo-marescas-under-perfo-2806.html",
       "category": "General"
     },
     {
-      "id": 2444,
-      "title": "Rebekah Vardy hits back at claim husband Jamie given 'day off' by Burnley boss - as he heads to watch former club Leicester instead",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rebekah-vardy-hits-back-at-claim-husband-jamie-given-day-off-by-b-2444.html",
+      "id": 2805,
+      "title": "Breaking: Jude Bellingham is shown a red card for DIVING in Real Madrid's first home defeat of the season - as furious Jose Mourinho accuses referee of 'liking to show his power' by sending off stars",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-jude-bellingham-is-shown-a-red-card-for-diving-in-real-m-2805.html",
+      "category": "General"
+    },
+    {
+      "id": 2804,
+      "title": "Man United's training ground in lockdown: Police keep guard at Carrington over fan protest after dismal 4-0 defeat by Brentford - as officers with dog handlers patrol outside",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-uniteds-training-ground-in-lockdown-police-keep-guard-at-carr-2804.html",
+      "category": "General"
+    },
+    {
+      "id": 2803,
+      "title": "Arsenal vs Man City - Premier League RECAP: Visitors left fuming as they are denied a penalty right at the death after Jurrien Timber levelled late on for the champions in dramatic encounter",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-vs-man-city-premier-league-recap-visitors-left-fuming-as--2803.html",
+      "category": "General"
+    },
+    {
+      "id": 2802,
+      "title": "Liverpool's form won't get them anywhere near a league title, writes IAN LADYMAN - and £123m Bradley Barcola contributed almost nothing positive in Merseyside derby draw",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/liverpools-form-wont-get-them-anywhere-near-a-league-title-writes-2802.html",
+      "category": "General"
+    },
+    {
+      "id": 2801,
+      "title": "Enzo Maresca claims the 'entire world' are demanding answers over 'strange' refereeing decisions that cost Man City at Arsenal: 'I've had messages from Spain, Italy, Greece - everywhere'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/enzo-maresca-claims-the-entire-world-are-demanding-answers-over-s-2801.html",
+      "category": "General"
+    },
+    {
+      "id": 2800,
+      "title": "Breaking: Axel Disasi opens up on his 'unfair' six-month Chelsea exile: Crystal Palace star admits he was 'genuinely hurt' at being banished to 'bomb squad' - and reveals it left him 'going to bed late and eating badly'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-axel-disasi-opens-up-on-his-unfair-six-month-chelsea-exi-2800.html",
+      "category": "General"
+    },
+    {
+      "id": 2799,
+      "title": "'I want to create a name for myself. I believe I'll be unstoppable': ANTHONY ELANGA on Newcastle's 'scary' potential, the 'one per cent gains' he got from Zlatan and Ronaldo, and speaking Spanish to ChatGPT",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-want-to-create-a-name-for-myself-i-believe-ill-be-unstoppable-a-2799.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 2798,
+      "title": "The nine major strategic blunders Ineos have made in three disastrous years at Man United - as Jason Wilcox pays with his job",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-nine-major-strategic-blunders-ineos-have-made-in-three-disast-2798.html",
+      "category": "General"
+    },
+    {
+      "id": 2797,
+      "title": "Aaron Ramsdale speaks out on drop from title-chaser to FOURTH-CHOICE in Championship: Ex-Arsenal star turned down Premier League moves - and pays £10 to watch his team's games at home",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aaron-ramsdale-speaks-out-on-drop-from-title-chaser-to-fourth-cho-2797.html",
       "category": "Gadgets"
-    },
-    {
-      "id": 2443,
-      "title": "Ashley Cole holds talks with Bristol Rovers about managerial role as pressure grows on current boss Steve Evans amid dismal run",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ashley-cole-holds-talks-with-bristol-rovers-about-managerial-role-2443.html",
-      "category": "General"
-    },
-    {
-      "id": 2442,
-      "title": "Hoops hero Duran keen to repay 'incredible' Celtic supporters",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hoops-hero-duran-keen-to-repay-incredible-celtic-supporters-2442.html",
-      "category": "General"
-    },
-    {
-      "id": 2441,
-      "title": "Will the real Hearts please stand up? Cut to pieces by Celtic, then destroyers of Dundee... you never know what you are going to get with Vrancken's side",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/will-the-real-hearts-please-stand-up-cut-to-pieces-by-celtic-then-2441.html",
-      "category": "General"
-    },
-    {
-      "id": 2440,
-      "title": "All aboard! Partick Thistle stars forced to take TRAIN to Elgin after coach trouble leaves Jags' travel plans derailed",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/all-aboard-partick-thistle-stars-forced-to-take-train-to-elgin-af-2440.html",
-      "category": "General"
-    },
-    {
-      "id": 2439,
-      "title": "Latest Update: Townsend badly needs another triumph at Twickenham to breathe fresh life into his reign",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-townsend-badly-needs-another-triumph-at-twickenham--2439.html",
-      "category": "General"
-    },
-    {
-      "id": 2438,
-      "title": "Rangers 2 Falkirk 1: It's chaos in Govan as Naderi puts Ibrox men top with stoppage time penalty",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-2-falkirk-1-its-chaos-in-govan-as-naderi-puts-ibrox-men-t-2438.html",
-      "category": "General"
-    },
-    {
-      "id": 2437,
-      "title": "Lionel Messi and Inter Miami are dumped out of MLS Playoffs in the first round after conceding heartbreaking last minute goal",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/lionel-messi-and-inter-miami-are-dumped-out-of-mls-playoffs-in-th-2437.html",
-      "category": "General"
-    },
-    {
-      "id": 2436,
-      "title": "Breaking: MOTHERWELL 3 HIBERNIAN 0: Steelmen seize the moment to give Johansson a much-needed win",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-motherwell-3-hibernian-0-steelmen-seize-the-moment-to-gi-2436.html",
-      "category": "General"
     }
   ]
 }
