@@ -1,86 +1,85 @@
 {
-  "generatedAt": "2026-12-02T09:52:34.446768",
-  "totalArticles": 1361,
+  "generatedAt": "2026-12-03T14:15:31.235322",
+  "totalArticles": 1465,
   "categoryBreakdown": {
-    "General": 1305,
-    "AI & Tech": 6,
-    "Gadgets": 35,
-    "Business & Policy": 12,
-    "EV & Auto": 2,
-    "Hardware & Chips": 1
+    "General": 1398,
+    "Business & Policy": 14,
+    "EV & Auto": 4,
+    "Gadgets": 43,
+    "AI & Tech": 6
   },
   "topSources": {
-    "Co": 260,
-    "Yahoo": 199,
-    "Dailymail": 195,
-    "Talksport": 142,
+    "Co": 303,
+    "Dailymail": 216,
+    "Yahoo": 197,
+    "Talksport": 131,
+    "Bulinews": 114,
     "90min": 90,
-    "Bulinews": 79,
-    "Theguardian": 79,
-    "Skysports": 74,
-    "Fourfourtwo": 68,
-    "Football-italia": 65
+    "Theguardian": 86,
+    "Fourfourtwo": 77,
+    "Skysports": 75,
+    "Football-italia": 67
   },
   "latestHeadlines": [
     {
-      "id": 2806,
-      "title": "Arsenal vs Man City combined XI: FIVE of Enzo Maresca's under-performing stars make the cut as title rivals gear up for crunch clash at the Emirates",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-vs-man-city-combined-xi-five-of-enzo-marescas-under-perfo-2806.html",
+      "id": 3271,
+      "title": "Tech Report: Liverpool wonderkid emerges as Bayern's \"absolute top target\" for left wing",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-liverpool-wonderkid-emerges-as-bayerns-absolute-top-t-3271.html",
       "category": "General"
     },
     {
-      "id": 2805,
-      "title": "Breaking: Jude Bellingham is shown a red card for DIVING in Real Madrid's first home defeat of the season - as furious Jose Mourinho accuses referee of 'liking to show his power' by sending off stars",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-jude-bellingham-is-shown-a-red-card-for-diving-in-real-m-2805.html",
+      "id": 3270,
+      "title": "Confirmed Lineups: Holstein Kiel vs. 1. FC Köln",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-holstein-kiel-vs-1-fc-kln-3270.html",
       "category": "General"
     },
     {
-      "id": 2804,
-      "title": "Man United's training ground in lockdown: Police keep guard at Carrington over fan protest after dismal 4-0 defeat by Brentford - as officers with dog handlers patrol outside",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-uniteds-training-ground-in-lockdown-police-keep-guard-at-carr-2804.html",
+      "id": 3269,
+      "title": "Confirmed Lineups: VfB Stuttgart vs. Dynamo Dresden",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-vfb-stuttgart-vs-dynamo-dresden-3269.html",
       "category": "General"
     },
     {
-      "id": 2803,
-      "title": "Arsenal vs Man City - Premier League RECAP: Visitors left fuming as they are denied a penalty right at the death after Jurrien Timber levelled late on for the champions in dramatic encounter",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-vs-man-city-premier-league-recap-visitors-left-fuming-as--2803.html",
+      "id": 3268,
+      "title": "Tech Report: Mario Vušković receives automatic contract extension at HSV until 2028",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-mario-vukovi-receives-automatic-contract-extension-at-3268.html",
       "category": "General"
     },
     {
-      "id": 2802,
-      "title": "Liverpool's form won't get them anywhere near a league title, writes IAN LADYMAN - and £123m Bradley Barcola contributed almost nothing positive in Merseyside derby draw",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/liverpools-form-wont-get-them-anywhere-near-a-league-title-writes-2802.html",
+      "id": 3267,
+      "title": "Werder Bremen in positive discussions with Clemens Fritz over contract talks",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/werder-bremen-in-positive-discussions-with-clemens-fritz-over-con-3267.html",
       "category": "General"
     },
     {
-      "id": 2801,
-      "title": "Enzo Maresca claims the 'entire world' are demanding answers over 'strange' refereeing decisions that cost Man City at Arsenal: 'I've had messages from Spain, Italy, Greece - everywhere'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/enzo-maresca-claims-the-entire-world-are-demanding-answers-over-s-2801.html",
+      "id": 3266,
+      "title": "Breaking: Confirmed lineups: FC Bayern vs. Hertha BSC",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-confirmed-lineups-fc-bayern-vs-hertha-bsc-3266.html",
       "category": "General"
     },
     {
-      "id": 2800,
-      "title": "Breaking: Axel Disasi opens up on his 'unfair' six-month Chelsea exile: Crystal Palace star admits he was 'genuinely hurt' at being banished to 'bomb squad' - and reveals it left him 'going to bed late and eating badly'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-axel-disasi-opens-up-on-his-unfair-six-month-chelsea-exi-2800.html",
+      "id": 3265,
+      "title": "Latest Update: DFB-Pokal: El Khannouss shines as Stuttgart advance with narrow win over Dresden",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-dfb-pokal-el-khannouss-shines-as-stuttgart-advance--3265.html",
       "category": "General"
     },
     {
-      "id": 2799,
-      "title": "'I want to create a name for myself. I believe I'll be unstoppable': ANTHONY ELANGA on Newcastle's 'scary' potential, the 'one per cent gains' he got from Zlatan and Ronaldo, and speaking Spanish to ChatGPT",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-want-to-create-a-name-for-myself-i-believe-ill-be-unstoppable-a-2799.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 2798,
-      "title": "The nine major strategic blunders Ineos have made in three disastrous years at Man United - as Jason Wilcox pays with his job",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-nine-major-strategic-blunders-ineos-have-made-in-three-disast-2798.html",
+      "id": 3264,
+      "title": "Confirmed lineups: Borussia Mönchengladbach vs. SV Darmstadt 98",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-borussia-mnchengladbach-vs-sv-darmstadt-98-3264.html",
       "category": "General"
     },
     {
-      "id": 2797,
-      "title": "Aaron Ramsdale speaks out on drop from title-chaser to FOURTH-CHOICE in Championship: Ex-Arsenal star turned down Premier League moves - and pays £10 to watch his team's games at home",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aaron-ramsdale-speaks-out-on-drop-from-title-chaser-to-fourth-cho-2797.html",
-      "category": "Gadgets"
+      "id": 3263,
+      "title": "Breaking: DFB-Pokal: De Regt the hat-trick hero as Kiel stun Köln to reach quarter-finals",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-dfb-pokal-de-regt-the-hat-trick-hero-as-kiel-stun-kln-to-3263.html",
+      "category": "General"
+    },
+    {
+      "id": 3262,
+      "title": "EXCLUSIVE: \"I had a bloody nose...\" – Owomoyela and Asamoah relive their most memorable Revierderby duels",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/exclusive-i-had-a-bloody-nose-owomoyela-and-asamoah-relive-their--3262.html",
+      "category": "General"
     }
   ]
 }
