@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-03T14:15:31.235322",
-  "totalArticles": 1465,
+  "generatedAt": "2026-12-04T09:27:04.835974",
+  "totalArticles": 1361,
   "categoryBreakdown": {
-    "General": 1398,
-    "Business & Policy": 14,
+    "General": 1301,
+    "Business & Policy": 15,
+    "Gadgets": 37,
     "EV & Auto": 4,
-    "Gadgets": 43,
-    "AI & Tech": 6
+    "AI & Tech": 4
   },
   "topSources": {
-    "Co": 303,
-    "Dailymail": 216,
-    "Yahoo": 197,
+    "Co": 286,
+    "Yahoo": 196,
+    "Dailymail": 147,
     "Talksport": 131,
-    "Bulinews": 114,
+    "Bulinews": 109,
     "90min": 90,
     "Theguardian": 86,
-    "Fourfourtwo": 77,
-    "Skysports": 75,
-    "Football-italia": 67
+    "Skysports": 73,
+    "Football-italia": 67,
+    "Fourfourtwo": 63
   },
   "latestHeadlines": [
     {
-      "id": 3271,
-      "title": "Tech Report: Liverpool wonderkid emerges as Bayern's \"absolute top target\" for left wing",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-liverpool-wonderkid-emerges-as-bayerns-absolute-top-t-3271.html",
+      "id": 3632,
+      "title": "Tech Report: Regional roots instead of betting logos: AutomatenspieleX analyzes what Mainz 05 and the Bundesliga show about the future of gambling sponsorship",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-regional-roots-instead-of-betting-logos-automatenspie-3632.html",
       "category": "General"
     },
     {
-      "id": 3270,
-      "title": "Confirmed Lineups: Holstein Kiel vs. 1. FC Köln",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-holstein-kiel-vs-1-fc-kln-3270.html",
+      "id": 3631,
+      "title": "Yan Couto at Como: What his Serie A form means for Borussia Dortmund",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/yan-couto-at-como-what-his-serie-a-form-means-for-borussia-dortmu-3631.html",
       "category": "General"
     },
     {
-      "id": 3269,
-      "title": "Confirmed Lineups: VfB Stuttgart vs. Dynamo Dresden",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-vfb-stuttgart-vs-dynamo-dresden-3269.html",
+      "id": 3630,
+      "title": "Manchester United 0-4 Brentford PLAYER RATINGS: Who was all over the place? Which players scored just 3/10? And how did Mauricio Pochettino fare?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/manchester-united-0-4-brentford-player-ratings-who-was-all-over-t-3630.html",
       "category": "General"
     },
     {
-      "id": 3268,
-      "title": "Tech Report: Mario Vušković receives automatic contract extension at HSV until 2028",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-mario-vukovi-receives-automatic-contract-extension-at-3268.html",
+      "id": 3629,
+      "title": "Bayern not worried about Nathaniel Brown's varying performances",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bayern-not-worried-about-nathaniel-browns-varying-performances-3629.html",
       "category": "General"
     },
     {
-      "id": 3267,
-      "title": "Werder Bremen in positive discussions with Clemens Fritz over contract talks",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/werder-bremen-in-positive-discussions-with-clemens-fritz-over-con-3267.html",
+      "id": 3628,
+      "title": "Manuel Neuer reveals he's expecting to retire at the end of the season just days after cheating claims by estranged wife",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/manuel-neuer-reveals-hes-expecting-to-retire-at-the-end-of-the-se-3628.html",
       "category": "General"
     },
     {
-      "id": 3266,
-      "title": "Breaking: Confirmed lineups: FC Bayern vs. Hertha BSC",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-confirmed-lineups-fc-bayern-vs-hertha-bsc-3266.html",
+      "id": 3627,
+      "title": "Breaking: Trey Nyoni is only 19 but he's in Liverpool's best XI right now and why the Reds attack looked pretty shot, writes LEWIS STEELE",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-trey-nyoni-is-only-19-but-hes-in-liverpools-best-xi-righ-3627.html",
       "category": "General"
     },
     {
-      "id": 3265,
-      "title": "Latest Update: DFB-Pokal: El Khannouss shines as Stuttgart advance with narrow win over Dresden",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-dfb-pokal-el-khannouss-shines-as-stuttgart-advance--3265.html",
+      "id": 3626,
+      "title": "Tech Report: Man United fan group brand owners 'dictators' and hit out at 'staggering hypocrisy' after club bans 13 supporters over tennis ball protest",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-man-united-fan-group-brand-owners-dictators-and-hit-o-3626.html",
       "category": "General"
     },
     {
-      "id": 3264,
-      "title": "Confirmed lineups: Borussia Mönchengladbach vs. SV Darmstadt 98",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-borussia-mnchengladbach-vs-sv-darmstadt-98-3264.html",
+      "id": 3625,
+      "title": "Industry News: Urs Fischer issues fitness update on Mainz duo Sano and Mwene",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-urs-fischer-issues-fitness-update-on-mainz-duo-sano-3625.html",
       "category": "General"
     },
     {
-      "id": 3263,
-      "title": "Breaking: DFB-Pokal: De Regt the hat-trick hero as Kiel stun Köln to reach quarter-finals",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-dfb-pokal-de-regt-the-hat-trick-hero-as-kiel-stun-kln-to-3263.html",
+      "id": 3624,
+      "title": "Latest Update: Ronnie O'Sullivan opens up on 'f****** horrible' mental health struggles - and admits it's a 'miracle' he's still playing snooker at 50: 'For three years, it's been hell'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-ronnie-osullivan-opens-up-on-f-horrible-mental-heal-3624.html",
       "category": "General"
     },
     {
-      "id": 3262,
-      "title": "EXCLUSIVE: \"I had a bloody nose...\" – Owomoyela and Asamoah relive their most memorable Revierderby duels",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/exclusive-i-had-a-bloody-nose-owomoyela-and-asamoah-relive-their--3262.html",
+      "id": 3623,
+      "title": "Arsenal will take urgent lessons from Man City draw: Mikel Arteta will surely rue Viktor Gyokeres substitution, while midfield pairing Bruno Guimaraes and Mikel Merino was a calamity waiting to happen, writes ISAAN KHAN",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-will-take-urgent-lessons-from-man-city-draw-mikel-arteta--3623.html",
       "category": "General"
     }
   ]
