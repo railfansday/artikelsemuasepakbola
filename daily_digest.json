@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-04T20:09:41.695808",
-  "totalArticles": 1312,
+  "generatedAt": "2026-12-05T05:25:19.817178",
+  "totalArticles": 1177,
   "categoryBreakdown": {
-    "General": 1257,
-    "Business & Policy": 18,
+    "General": 1125,
     "Gadgets": 30,
-    "EV & Auto": 4,
-    "AI & Tech": 3
+    "Business & Policy": 15,
+    "AI & Tech": 3,
+    "EV & Auto": 4
   },
   "topSources": {
-    "Co": 249,
-    "Yahoo": 184,
-    "Dailymail": 146,
-    "Talksport": 133,
-    "Bulinews": 129,
+    "Co": 201,
+    "Yahoo": 182,
+    "Dailymail": 150,
+    "Talksport": 118,
+    "Bulinews": 99,
     "90min": 90,
-    "Theguardian": 78,
-    "Football-italia": 75,
-    "Skysports": 65,
-    "Fourfourtwo": 53
+    "Theguardian": 66,
+    "Football-italia": 63,
+    "Skysports": 52,
+    "Fourfourtwo": 52
   },
   "latestHeadlines": [
     {
-      "id": 3944,
-      "title": "INTERVIEW: Paderborn and USMNT midfielder Santiago Castañeda excited for \"dream\" Bayern test after 8-1 demolition of Schalke",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/interview-paderborn-and-usmnt-midfielder-santiago-castaeda-excite-3944.html",
+      "id": 4121,
+      "title": "Tech Report: Enzo Maresca claims the 'entire world' are demanding answers over 'strange' refereeing decisions that cost Man City at Arsenal: 'I've had messages from Spain, Italy, Greece - everywhere'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-enzo-maresca-claims-the-entire-world-are-demanding-an-4121.html",
       "category": "General"
     },
     {
-      "id": 3943,
-      "title": "Tech Report: \"It's certainly a good sign...\" – Marseille forward responds to Bayern links",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-its-certainly-a-good-sign-marseille-forward-responds--3943.html",
+      "id": 4120,
+      "title": "Axel Disasi opens up on his 'unfair' six-month Chelsea exile: Crystal Palace star admits he was 'genuinely hurt' at being banished to 'bomb squad' - and reveals it left him 'going to bed late and eating badly'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/axel-disasi-opens-up-on-his-unfair-six-month-chelsea-exile-crysta-4120.html",
       "category": "General"
     },
     {
-      "id": 3942,
-      "title": "Tech Report: Facundo Medina facing lengthy ban after red card in Leverkusen's DFB-Pokal defeat against Leipzig",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-facundo-medina-facing-lengthy-ban-after-red-card-in-l-3942.html",
+      "id": 4119,
+      "title": "The nine major strategic blunders Ineos have made in three disastrous years at Man United - as Jason Wilcox pays with his job",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-nine-major-strategic-blunders-ineos-have-made-in-three-disast-4119.html",
       "category": "General"
     },
     {
-      "id": 3941,
-      "title": "Women's Football Preview: Germany vs. Peru",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/womens-football-preview-germany-vs-peru-3941.html",
+      "id": 4118,
+      "title": "Breaking: Nicky Butt tears into Lisandro Martinez for 'eyeballing' booing Man United fans after Brentford hammering: 'Get your head down and walk off'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-nicky-butt-tears-into-lisandro-martinez-for-eyeballing-b-4118.html",
       "category": "General"
     },
     {
-      "id": 3940,
-      "title": "FC Schalke 04 vs. Borussia Dortmund preview: The Revierderby makes its grand return",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fc-schalke-04-vs-borussia-dortmund-preview-the-revierderby-makes--3940.html",
+      "id": 4117,
+      "title": "Aaron Ramsdale speaks out on drop from title-chaser to FOURTH-CHOICE in Championship: Ex-Arsenal star turned down Premier League moves - and pays £10 to watch his team's games at home",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aaron-ramsdale-speaks-out-on-drop-from-title-chaser-to-fourth-cho-4117.html",
+      "category": "Gadgets"
+    },
+    {
+      "id": 4116,
+      "title": "Latest Update: Tottenham outcast Richarlison attracting interest from Brazil, Turkey and Saudi Arabia as club look to move him on in January... but Man United are exploring alternative options up front",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-tottenham-outcast-richarlison-attracting-interest-f-4116.html",
       "category": "General"
     },
     {
-      "id": 3939,
-      "title": "DFB confirm six-game suspension for Leverkusen's Medina",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/dfb-confirm-six-game-suspension-for-leverkusens-medina-3939.html",
+      "id": 4115,
+      "title": "A farmers' daughter, second in the race for the Ballon D'Or having come back from a career-threatening eye condition. Why EWA Pajor is the major obstacle between Ireland and a place at World Cup in Brazil...",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/a-farmers-daughter-second-in-the-race-for-the-ballon-dor-having-c-4115.html",
       "category": "General"
     },
     {
-      "id": 3938,
-      "title": "16-year-old Bayern goalkeeper set for first Bundesliga squad inclusion against Paderborn",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/16-year-old-bayern-goalkeeper-set-for-first-bundesliga-squad-incl-3938.html",
+      "id": 4114,
+      "title": "Latest Update: Welsh police open investigation into social media video of Cardiff fans singing racist song about Swansea captain Ben Cabango - as club threaten to ban them",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-welsh-police-open-investigation-into-social-media-v-4114.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 4113,
+      "title": "Revealed: The home truths Unai Emery delivered to his Aston Villa players during seven-game winless run, his frustration with summer signings as squad's doubts over Alejandro Garnacho uncovered - and the trio set to be exiled in January",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/revealed-the-home-truths-unai-emery-delivered-to-his-aston-villa--4113.html",
       "category": "General"
     },
     {
-      "id": 3937,
-      "title": "This season from hell is no longer just a quirk and Man United are in a genuine fight for Premier League survival, writes CHRIS WHEELER. Here are the four fixes Mauricio Pochettino must make to avert a full-blown crisis",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/this-season-from-hell-is-no-longer-just-a-quirk-and-man-united-ar-3937.html",
-      "category": "General"
-    },
-    {
-      "id": 3936,
-      "title": "Bayern Munich identify leading candidate in search for fresh striker",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bayern-munich-identify-leading-candidate-in-search-for-fresh-stri-3936.html",
-      "category": "General"
-    },
-    {
-      "id": 3935,
-      "title": "Brighton among clubs interested in on-loan Leverkusen striker likened to Haaland",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/brighton-among-clubs-interested-in-on-loan-leverkusen-striker-lik-3935.html",
+      "id": 4112,
+      "title": "Jose Mourinho insists he will call up suspended Jude Bellingham for Real Madrid game tomorrow - as he calls for 'justice' after red card for diving",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/jose-mourinho-insists-he-will-call-up-suspended-jude-bellingham-f-4112.html",
       "category": "General"
     }
   ]
