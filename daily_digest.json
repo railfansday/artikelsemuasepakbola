@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-05T05:25:19.817178",
-  "totalArticles": 1177,
+  "generatedAt": "2026-12-05T14:58:18.374254",
+  "totalArticles": 1283,
   "categoryBreakdown": {
-    "General": 1125,
-    "Gadgets": 30,
-    "Business & Policy": 15,
+    "General": 1223,
+    "Gadgets": 38,
     "AI & Tech": 3,
+    "Business & Policy": 15,
     "EV & Auto": 4
   },
   "topSources": {
-    "Co": 201,
-    "Yahoo": 182,
-    "Dailymail": 150,
+    "Yahoo": 218,
+    "Co": 202,
+    "Dailymail": 157,
+    "Bulinews": 121,
     "Talksport": 118,
-    "Bulinews": 99,
     "90min": 90,
-    "Theguardian": 66,
-    "Football-italia": 63,
-    "Skysports": 52,
-    "Fourfourtwo": 52
+    "Football-italia": 75,
+    "Theguardian": 71,
+    "Skysports": 64,
+    "Fourfourtwo": 61
   },
   "latestHeadlines": [
     {
-      "id": 4121,
-      "title": "Tech Report: Enzo Maresca claims the 'entire world' are demanding answers over 'strange' refereeing decisions that cost Man City at Arsenal: 'I've had messages from Spain, Italy, Greece - everywhere'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-enzo-maresca-claims-the-entire-world-are-demanding-an-4121.html",
+      "id": 4404,
+      "title": "Breaking: \"We have to be realistic and calm”: Kompany stresses Bayern need to be “pragmatic” right now",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-we-have-to-be-realistic-and-calm-kompany-stresses-bayern-4404.html",
       "category": "General"
     },
     {
-      "id": 4120,
-      "title": "Axel Disasi opens up on his 'unfair' six-month Chelsea exile: Crystal Palace star admits he was 'genuinely hurt' at being banished to 'bomb squad' - and reveals it left him 'going to bed late and eating badly'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/axel-disasi-opens-up-on-his-unfair-six-month-chelsea-exile-crysta-4120.html",
+      "id": 4403,
+      "title": "Breaking: “It's a huge honour”: Tah shares delight after captaining Bayern to victory over Paderborn",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-its-a-huge-honour-tah-shares-delight-after-captaining-ba-4403.html",
       "category": "General"
     },
     {
-      "id": 4119,
-      "title": "The nine major strategic blunders Ineos have made in three disastrous years at Man United - as Jason Wilcox pays with his job",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-nine-major-strategic-blunders-ineos-have-made-in-three-disast-4119.html",
+      "id": 4402,
+      "title": "Breaking: Baack regrets costly mistake after Paderborn's narrow defeat at Bayern as Kettemann focuses on positives",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-baack-regrets-costly-mistake-after-paderborns-narrow-def-4402.html",
       "category": "General"
     },
     {
-      "id": 4118,
-      "title": "Breaking: Nicky Butt tears into Lisandro Martinez for 'eyeballing' booing Man United fans after Brentford hammering: 'Get your head down and walk off'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-nicky-butt-tears-into-lisandro-martinez-for-eyeballing-b-4118.html",
+      "id": 4401,
+      "title": "“Let's see what is possible”: Vandevoordt on RB Leipzig's title hopes and personal goal",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/lets-see-what-is-possible-vandevoordt-on-rb-leipzigs-title-hopes--4401.html",
       "category": "General"
     },
     {
-      "id": 4117,
-      "title": "Aaron Ramsdale speaks out on drop from title-chaser to FOURTH-CHOICE in Championship: Ex-Arsenal star turned down Premier League moves - and pays £10 to watch his team's games at home",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aaron-ramsdale-speaks-out-on-drop-from-title-chaser-to-fourth-cho-4117.html",
-      "category": "Gadgets"
-    },
-    {
-      "id": 4116,
-      "title": "Latest Update: Tottenham outcast Richarlison attracting interest from Brazil, Turkey and Saudi Arabia as club look to move him on in January... but Man United are exploring alternative options up front",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-tottenham-outcast-richarlison-attracting-interest-f-4116.html",
+      "id": 4400,
+      "title": "INTERVIEW: Gerald Asamoah urges Schalke to fight for the badge in Revierderby after 8-1 defeat",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/interview-gerald-asamoah-urges-schalke-to-fight-for-the-badge-in--4400.html",
       "category": "General"
     },
     {
-      "id": 4115,
-      "title": "A farmers' daughter, second in the race for the Ballon D'Or having come back from a career-threatening eye condition. Why EWA Pajor is the major obstacle between Ireland and a place at World Cup in Brazil...",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/a-farmers-daughter-second-in-the-race-for-the-ballon-dor-having-c-4115.html",
+      "id": 4399,
+      "title": "2. Bundesliga preview: FC St. Pauli vs. 1. FC Heidenheim",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/2-bundesliga-preview-fc-st-pauli-vs-1-fc-heidenheim-4399.html",
       "category": "General"
     },
     {
-      "id": 4114,
-      "title": "Latest Update: Welsh police open investigation into social media video of Cardiff fans singing racist song about Swansea captain Ben Cabango - as club threaten to ban them",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-welsh-police-open-investigation-into-social-media-v-4114.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 4113,
-      "title": "Revealed: The home truths Unai Emery delivered to his Aston Villa players during seven-game winless run, his frustration with summer signings as squad's doubts over Alejandro Garnacho uncovered - and the trio set to be exiled in January",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/revealed-the-home-truths-unai-emery-delivered-to-his-aston-villa--4113.html",
+      "id": 4398,
+      "title": "Man United are a mess, a team locked in a spiral of self-harm in a tunnel without a light - and may have even got WORSE under Mauricio Pochettino after dismal Newcastle defeat, writes IAN LADYMAN",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-are-a-mess-a-team-locked-in-a-spiral-of-self-harm-in-a-4398.html",
       "category": "General"
     },
     {
-      "id": 4112,
-      "title": "Jose Mourinho insists he will call up suspended Jude Bellingham for Real Madrid game tomorrow - as he calls for 'justice' after red card for diving",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/jose-mourinho-insists-he-will-call-up-suspended-jude-bellingham-f-4112.html",
+      "id": 4397,
+      "title": "Estevao the hero for Chelsea as TWO goals in stoppage time save desperate Xabi Alonso from calls for the sack in dramatic victory over Crystal Palace, writes KIERAN GILL",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/estevao-the-hero-for-chelsea-as-two-goals-in-stoppage-time-save-d-4397.html",
+      "category": "General"
+    },
+    {
+      "id": 4396,
+      "title": "Breaking: 2. Bundesliga preview: SV Darmstadt 98 vs. Eintracht Braunschweig",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-2-bundesliga-preview-sv-darmstadt-98-vs-eintracht-brauns-4396.html",
+      "category": "General"
+    },
+    {
+      "id": 4395,
+      "title": "Bradley Barcola's 95th-minute winner for Liverpool in victory over Sunderland was worth its weight in gold and should be the moment to spark his Anfield career into life after £123m move, writes LEWIS STEELE",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bradley-barcolas-95th-minute-winner-for-liverpool-in-victory-over-4395.html",
       "category": "General"
     }
   ]
