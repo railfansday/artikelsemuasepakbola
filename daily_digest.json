@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-06T14:57:43.254488",
-  "totalArticles": 1209,
+  "generatedAt": "2026-12-06T23:47:53.417874",
+  "totalArticles": 1303,
   "categoryBreakdown": {
-    "General": 1151,
-    "Business & Policy": 8,
-    "Gadgets": 42,
-    "EV & Auto": 5,
-    "AI & Tech": 3
+    "General": 1240,
+    "Gadgets": 46,
+    "AI & Tech": 3,
+    "EV & Auto": 6,
+    "Business & Policy": 8
   },
   "topSources": {
-    "Yahoo": 202,
-    "Co": 202,
-    "Dailymail": 152,
-    "Talksport": 102,
+    "Co": 254,
+    "Yahoo": 201,
+    "Dailymail": 143,
+    "Talksport": 114,
     "90min": 90,
-    "Theguardian": 72,
-    "Bulinews": 66,
-    "Skysports": 62,
-    "Fourfourtwo": 61,
-    "Football-italia": 58
+    "Skysports": 76,
+    "Theguardian": 76,
+    "Football-italia": 71,
+    "Fourfourtwo": 62,
+    "Bulinews": 60
   },
   "latestHeadlines": [
     {
-      "id": 5117,
-      "title": "What insiders are saying about Jason Wilcox's axeing at Man United: IAN HERBERT on how indecisive Omar Berrada survives in Sir Jim Ratcliffe's wreckage",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/what-insiders-are-saying-about-jason-wilcoxs-axeing-at-man-united-5117.html",
+      "id": 5420,
+      "title": "Industry News: Bruno Guimaraes is 'fooling' Arsenal fans into thinking he's better than he is with displays of passion, claims Jamie Carragher",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bruno-guimaraes-is-fooling-arsenal-fans-into-thinki-5420.html",
       "category": "General"
     },
     {
-      "id": 5116,
-      "title": "Mauricio Pochettino's Man United power grab moment: With Jason Wilcox sacked the new manager needs transfer control at a desperate club - but buying wrong again could be fatal, writes IAN LADYMAN",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mauricio-pochettinos-man-united-power-grab-moment-with-jason-wilc-5116.html",
+      "id": 5419,
+      "title": "Why uber-confident Emmanuel Emegha is the solution to Chelsea's striker problems - and how the former goalkeeper proved Xabi Alonso wrong",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/why-uber-confident-emmanuel-emegha-is-the-solution-to-chelseas-st-5419.html",
       "category": "General"
     },
     {
-      "id": 5115,
-      "title": "Latest Update: Save our stadium! Man United fans to stage protest against prepares to knock down Old Trafford and build £2bn 'Wembley of the North'- and say 82 PER CENT agree with them",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-save-our-stadium-man-united-fans-to-stage-protest-a-5115.html",
+      "id": 5418,
+      "title": "'Completely disingenuous Brendan Rodgers tried to extricate himself from Celtic for move to Saudi Arabia - and he can sue me if I'm wrong': Boss's scathing attack on former manager",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/completely-disingenuous-brendan-rodgers-tried-to-extricate-himsel-5418.html",
       "category": "General"
     },
     {
-      "id": 5114,
-      "title": "Tottenham are four times more dangerous when James Maddison plays - this is how he became their saviour, and the flawed transfer strategy that means they can't win without him",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tottenham-are-four-times-more-dangerous-when-james-maddison-plays-5114.html",
+      "id": 5417,
+      "title": "Inside Jack Grealish's Everton comeback: Exile over pub trip seen as 'kick up the backside', how he got back into David Moyes' good books - and his private determination to prove 'Jack the Lad' critics wrong",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/inside-jack-grealishs-everton-comeback-exile-over-pub-trip-seen-a-5417.html",
       "category": "General"
     },
     {
-      "id": 5113,
-      "title": "Enzo Maresca demands referees publish VAR audio of Arsenal handball farce as Man City boss reveals he has NOT received an apology for controversial error",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/enzo-maresca-demands-referees-publish-var-audio-of-arsenal-handba-5113.html",
+      "id": 5416,
+      "title": "Latest Update: Former £50m Chelsea and Arsenal star Jorginho, 34, fails a drugs test - and could face four-year ban to effectively end his career",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-former-50m-chelsea-and-arsenal-star-jorginho-34-fai-5416.html",
       "category": "General"
     },
     {
-      "id": 5112,
-      "title": "Industry News: 'The WORST I can remember': Alan Shearer delivers brutal Man United verdict and warns Bruno Fernandes 'petulance' is the 'last thing' the Red Devils need in a relegation battle",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-the-worst-i-can-remember-alan-shearer-delivers-brut-5112.html",
+      "id": 5415,
+      "title": "Football commentator and presenter Jacqui Oatley, 51, has £1,000 phone stolen at London pub by 'aggressive' man who used selling flowers as a ruse",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/football-commentator-and-presenter-jacqui-oatley-51-has-1000-phon-5415.html",
+      "category": "Gadgets"
+    },
+    {
+      "id": 5414,
+      "title": "How Neymar Jr came close to joining MAN CITY after leaving Paris Saint-Germain - as Brazilian admits that rival superstar Kylian Mbappe played a role in why he left the Ligue 1 giants",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/how-neymar-jr-came-close-to-joining-man-city-after-leaving-paris--5414.html",
       "category": "General"
     },
     {
-      "id": 5111,
-      "title": "'We're not in the best mental state': Mauricio Pochettino admits Man United are struggling and insists he is NOT a magician who can solve their problems on his own ahead of must-win game against Coventry",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/were-not-in-the-best-mental-state-mauricio-pochettino-admits-man--5111.html",
+      "id": 5413,
+      "title": "'I want to create a name for myself. I believe I'll be unstoppable': ANTHONY ELANGA on Newcastle's 'scary' potential, the 'one per cent gains' he got from Zlatan and Ronaldo, and speaking Spanish to ChatGPT",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-want-to-create-a-name-for-myself-i-believe-ill-be-unstoppable-a-5413.html",
+      "category": "AI & Tech"
+    },
+    {
+      "id": 5412,
+      "title": "England take HUGE step towards securing place at Women's World Cup after thumping Ukraine in first leg of play-off - but questions remain for Sarina Wiegman's side",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/england-take-huge-step-towards-securing-place-at-womens-world-cup-5412.html",
       "category": "General"
     },
     {
-      "id": 5110,
-      "title": "How football can bring memories back to life... Alan Rough has seen first-hand the ravages of dementia but knows that sport can still spark vivid recollections and moments of sheer joy",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/how-football-can-bring-memories-back-to-life-alan-rough-has-seen--5110.html",
-      "category": "General"
-    },
-    {
-      "id": 5109,
-      "title": "A 10-year-old accused of racism, teen gangs in balaclavas and parents failing their children: The rising scourge of football 'schooligans' from Grimsby to Wrexham - and how clubs and police are tackling them",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/a-10-year-old-accused-of-racism-teen-gangs-in-balaclavas-and-pare-5109.html",
-      "category": "General"
-    },
-    {
-      "id": 5108,
-      "title": "Martin O'Neill is making himself a significant part of the problem at Celtic",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/martin-oneill-is-making-himself-a-significant-part-of-the-problem-5108.html",
+      "id": 5411,
+      "title": "Latest Update: Newcastle 2-1 Manchester United PLAYER RATINGS: Whose selection was baffling? Which United star's body language is as bad as his performances?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-newcastle-2-1-manchester-united-player-ratings-whos-5411.html",
       "category": "General"
     }
   ]
