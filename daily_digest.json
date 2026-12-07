@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-06T23:47:53.417874",
-  "totalArticles": 1303,
+  "generatedAt": "2026-12-07T05:26:10.967116",
+  "totalArticles": 1135,
   "categoryBreakdown": {
-    "General": 1240,
-    "Gadgets": 46,
+    "General": 1086,
+    "Gadgets": 32,
     "AI & Tech": 3,
     "EV & Auto": 6,
     "Business & Policy": 8
   },
   "topSources": {
-    "Co": 254,
-    "Yahoo": 201,
-    "Dailymail": 143,
-    "Talksport": 114,
+    "Co": 213,
+    "Yahoo": 153,
+    "Dailymail": 141,
+    "Talksport": 108,
     "90min": 90,
-    "Skysports": 76,
-    "Theguardian": 76,
-    "Football-italia": 71,
-    "Fourfourtwo": 62,
-    "Bulinews": 60
+    "Theguardian": 71,
+    "Skysports": 58,
+    "Football365": 54,
+    "Bulinews": 52,
+    "Football-italia": 52
   },
   "latestHeadlines": [
     {
-      "id": 5420,
-      "title": "Industry News: Bruno Guimaraes is 'fooling' Arsenal fans into thinking he's better than he is with displays of passion, claims Jamie Carragher",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bruno-guimaraes-is-fooling-arsenal-fans-into-thinki-5420.html",
+      "id": 5555,
+      "title": "Confirmed 2. Bundesliga lineups: 1. FC Kaiserslautern vs. Greuther Fürth",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-2-bundesliga-lineups-1-fc-kaiserslautern-vs-greuther-fr-5555.html",
       "category": "General"
     },
     {
-      "id": 5419,
-      "title": "Why uber-confident Emmanuel Emegha is the solution to Chelsea's striker problems - and how the former goalkeeper proved Xabi Alonso wrong",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/why-uber-confident-emmanuel-emegha-is-the-solution-to-chelseas-st-5419.html",
+      "id": 5554,
+      "title": "Confirmed 2. Bundesliga lineups: 1. FC Nürnberg vs. VfL Bochum",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-2-bundesliga-lineups-1-fc-nrnberg-vs-vfl-bochum-5554.html",
       "category": "General"
     },
     {
-      "id": 5418,
-      "title": "'Completely disingenuous Brendan Rodgers tried to extricate himself from Celtic for move to Saudi Arabia - and he can sue me if I'm wrong': Boss's scathing attack on former manager",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/completely-disingenuous-brendan-rodgers-tried-to-extricate-himsel-5418.html",
+      "id": 5553,
+      "title": "FC Bayern open to extending Sven Ulreich's contract",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fc-bayern-open-to-extending-sven-ulreichs-contract-5553.html",
       "category": "General"
     },
     {
-      "id": 5417,
-      "title": "Inside Jack Grealish's Everton comeback: Exile over pub trip seen as 'kick up the backside', how he got back into David Moyes' good books - and his private determination to prove 'Jack the Lad' critics wrong",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/inside-jack-grealishs-everton-comeback-exile-over-pub-trip-seen-a-5417.html",
+      "id": 5552,
+      "title": "\"He did a great job\" – Eberl praises Karl for role in win over Paderborn",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/he-did-a-great-job-eberl-praises-karl-for-role-in-win-over-paderb-5552.html",
       "category": "General"
     },
     {
-      "id": 5416,
-      "title": "Latest Update: Former £50m Chelsea and Arsenal star Jorginho, 34, fails a drugs test - and could face four-year ban to effectively end his career",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-former-50m-chelsea-and-arsenal-star-jorginho-34-fai-5416.html",
+      "id": 5551,
+      "title": "RB Leipzig's aims for a reserve team accepted into sixth-tier Sachsenliga",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rb-leipzigs-aims-for-a-reserve-team-accepted-into-sixth-tier-sach-5551.html",
       "category": "General"
     },
     {
-      "id": 5415,
-      "title": "Football commentator and presenter Jacqui Oatley, 51, has £1,000 phone stolen at London pub by 'aggressive' man who used selling flowers as a ruse",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/football-commentator-and-presenter-jacqui-oatley-51-has-1000-phon-5415.html",
-      "category": "Gadgets"
-    },
-    {
-      "id": 5414,
-      "title": "How Neymar Jr came close to joining MAN CITY after leaving Paris Saint-Germain - as Brazilian admits that rival superstar Kylian Mbappe played a role in why he left the Ligue 1 giants",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/how-neymar-jr-came-close-to-joining-man-city-after-leaving-paris--5414.html",
+      "id": 5550,
+      "title": "Man United chief exec Omar Berrada throws back his 'P45' at prankster who mocked him in their latest defeat away at Newcastle - days after his right-hand man Jason Wilcox was sacked",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-chief-exec-omar-berrada-throws-back-his-p45-at-prankst-5550.html",
       "category": "General"
     },
     {
-      "id": 5413,
-      "title": "'I want to create a name for myself. I believe I'll be unstoppable': ANTHONY ELANGA on Newcastle's 'scary' potential, the 'one per cent gains' he got from Zlatan and Ronaldo, and speaking Spanish to ChatGPT",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-want-to-create-a-name-for-myself-i-believe-ill-be-unstoppable-a-5413.html",
-      "category": "AI & Tech"
-    },
-    {
-      "id": 5412,
-      "title": "England take HUGE step towards securing place at Women's World Cup after thumping Ukraine in first leg of play-off - but questions remain for Sarina Wiegman's side",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/england-take-huge-step-towards-securing-place-at-womens-world-cup-5412.html",
+      "id": 5549,
+      "title": "Confirmed lineups: RB Leipzig vs. Mainz 05",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-rb-leipzig-vs-mainz-05-5549.html",
       "category": "General"
     },
     {
-      "id": 5411,
-      "title": "Latest Update: Newcastle 2-1 Manchester United PLAYER RATINGS: Whose selection was baffling? Which United star's body language is as bad as his performances?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-newcastle-2-1-manchester-united-player-ratings-whos-5411.html",
+      "id": 5548,
+      "title": "Man United are a mess, a team locked in a spiral of self-harm in a tunnel without a light - and may have even got WORSE under Mauricio Pochettino after dismal Newcastle defeat, writes IAN LADYMAN",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-are-a-mess-a-team-locked-in-a-spiral-of-self-harm-in-a-5548.html",
+      "category": "General"
+    },
+    {
+      "id": 5547,
+      "title": "Estevao the hero for Chelsea as TWO goals in stoppage time save desperate Xabi Alonso from calls for the sack in dramatic victory over Crystal Palace, writes KIERAN GILL",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/estevao-the-hero-for-chelsea-as-two-goals-in-stoppage-time-save-d-5547.html",
+      "category": "General"
+    },
+    {
+      "id": 5546,
+      "title": "Confirmed lineups: Bayer Leverkusen vs. Borussia Mönchengladbach",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-bayer-leverkusen-vs-borussia-mnchengladbach-5546.html",
       "category": "General"
     }
   ]
