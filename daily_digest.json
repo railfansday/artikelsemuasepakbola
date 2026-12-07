@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-07T05:26:10.967116",
-  "totalArticles": 1135,
+  "generatedAt": "2026-12-07T17:59:16.708595",
+  "totalArticles": 1340,
   "categoryBreakdown": {
-    "General": 1086,
-    "Gadgets": 32,
-    "AI & Tech": 3,
-    "EV & Auto": 6,
-    "Business & Policy": 8
+    "General": 1285,
+    "Business & Policy": 11,
+    "Gadgets": 34,
+    "EV & Auto": 7,
+    "AI & Tech": 3
   },
   "topSources": {
-    "Co": 213,
-    "Yahoo": 153,
-    "Dailymail": 141,
-    "Talksport": 108,
+    "Co": 251,
+    "Yahoo": 193,
+    "Dailymail": 158,
+    "Talksport": 124,
     "90min": 90,
-    "Theguardian": 71,
-    "Skysports": 58,
-    "Football365": 54,
-    "Bulinews": 52,
-    "Football-italia": 52
+    "Theguardian": 77,
+    "Football365": 76,
+    "Bulinews": 72,
+    "Football-italia": 70,
+    "Skysports": 70
   },
   "latestHeadlines": [
     {
-      "id": 5555,
-      "title": "Confirmed 2. Bundesliga lineups: 1. FC Kaiserslautern vs. Greuther Fürth",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-2-bundesliga-lineups-1-fc-kaiserslautern-vs-greuther-fr-5555.html",
+      "id": 5895,
+      "title": "Southampton- and Milan-linked Borussia Dortmund youngster suffers long-term injury",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/southampton-and-milan-linked-borussia-dortmund-youngster-suffers--5895.html",
       "category": "General"
     },
     {
-      "id": 5554,
-      "title": "Confirmed 2. Bundesliga lineups: 1. FC Nürnberg vs. VfL Bochum",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-2-bundesliga-lineups-1-fc-nrnberg-vs-vfl-bochum-5554.html",
+      "id": 5894,
+      "title": "Industry News: Bayern could make €10m move for Union Berlin youngster in January with immediate first-team squad place planned",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bayern-could-make-10m-move-for-union-berlin-youngst-5894.html",
       "category": "General"
     },
     {
-      "id": 5553,
-      "title": "FC Bayern open to extending Sven Ulreich's contract",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fc-bayern-open-to-extending-sven-ulreichs-contract-5553.html",
+      "id": 5893,
+      "title": "Bundesliga Team of the Week – Matchday 12",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bundesliga-team-of-the-week-matchday-12-5893.html",
       "category": "General"
     },
     {
-      "id": 5552,
-      "title": "\"He did a great job\" – Eberl praises Karl for role in win over Paderborn",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/he-did-a-great-job-eberl-praises-karl-for-role-in-win-over-paderb-5552.html",
+      "id": 5892,
+      "title": "Outgoing DFB chief slams Bayern over Musiala treatment and reveals World Cup incident",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/outgoing-dfb-chief-slams-bayern-over-musiala-treatment-and-reveal-5892.html",
       "category": "General"
     },
     {
-      "id": 5551,
-      "title": "RB Leipzig's aims for a reserve team accepted into sixth-tier Sachsenliga",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rb-leipzigs-aims-for-a-reserve-team-accepted-into-sixth-tier-sach-5551.html",
+      "id": 5891,
+      "title": "McGree and Peart-Harris missing for West Ham trip",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mcgree-and-peart-harris-missing-for-west-ham-trip-5891.html",
       "category": "General"
     },
     {
-      "id": 5550,
-      "title": "Man United chief exec Omar Berrada throws back his 'P45' at prankster who mocked him in their latest defeat away at Newcastle - days after his right-hand man Jason Wilcox was sacked",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-chief-exec-omar-berrada-throws-back-his-p45-at-prankst-5550.html",
+      "id": 5890,
+      "title": "Tech Report: Maresca talks Rodri, Pedri, Lamine, Haaland, Flick ahead of Barcelona vs Manchester City: &#8216;They&#8217;re favourites in this competition&#8217;",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-maresca-talks-rodri-pedri-lamine-haaland-flick-ahead--5890.html",
       "category": "General"
     },
     {
-      "id": 5549,
-      "title": "Confirmed lineups: RB Leipzig vs. Mainz 05",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-rb-leipzig-vs-mainz-05-5549.html",
+      "id": 5889,
+      "title": "Paderborn dealt major injury blow as key player faces months on the sidelines",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/paderborn-dealt-major-injury-blow-as-key-player-faces-months-on-t-5889.html",
       "category": "General"
     },
     {
-      "id": 5548,
-      "title": "Man United are a mess, a team locked in a spiral of self-harm in a tunnel without a light - and may have even got WORSE under Mauricio Pochettino after dismal Newcastle defeat, writes IAN LADYMAN",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-are-a-mess-a-team-locked-in-a-spiral-of-self-harm-in-a-5548.html",
+      "id": 5888,
+      "title": "Breaking: Journalist suggests Liverpool need midfield addition in January",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-journalist-suggests-liverpool-need-midfield-addition-in--5888.html",
       "category": "General"
     },
     {
-      "id": 5547,
-      "title": "Estevao the hero for Chelsea as TWO goals in stoppage time save desperate Xabi Alonso from calls for the sack in dramatic victory over Crystal Palace, writes KIERAN GILL",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/estevao-the-hero-for-chelsea-as-two-goals-in-stoppage-time-save-d-5547.html",
+      "id": 5887,
+      "title": "Portsmouth's mentality is to 'bounce back' - Pack",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/portsmouths-mentality-is-to-bounce-back-pack-5887.html",
       "category": "General"
     },
     {
-      "id": 5546,
-      "title": "Confirmed lineups: Bayer Leverkusen vs. Borussia Mönchengladbach",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-lineups-bayer-leverkusen-vs-borussia-mnchengladbach-5546.html",
+      "id": 5886,
+      "title": "Déjà vu in Rotterdam? Feyenoord get familiar feeling as strong start turns into nine games without a win",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/dj-vu-in-rotterdam-feyenoord-get-familiar-feeling-as-strong-start-5886.html",
       "category": "General"
     }
   ]
