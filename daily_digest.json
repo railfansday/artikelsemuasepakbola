@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-08T06:00:05.965210",
-  "totalArticles": 1309,
+  "generatedAt": "2026-12-08T17:51:14.852426",
+  "totalArticles": 1368,
   "categoryBreakdown": {
-    "General": 1256,
-    "Gadgets": 35,
-    "EV & Auto": 5,
-    "Business & Policy": 10,
+    "General": 1311,
+    "Business & Policy": 8,
+    "Gadgets": 40,
+    "EV & Auto": 6,
     "AI & Tech": 3
   },
   "topSources": {
-    "Co": 237,
-    "Yahoo": 198,
-    "Dailymail": 152,
-    "Talksport": 128,
+    "Co": 244,
+    "Yahoo": 194,
+    "Dailymail": 157,
+    "Talksport": 136,
+    "Football365": 91,
     "90min": 90,
-    "Theguardian": 77,
-    "Football365": 73,
-    "Skysports": 68,
-    "Bulinews": 67,
-    "Football-italia": 61
+    "Bulinews": 79,
+    "Theguardian": 79,
+    "Football-italia": 67,
+    "Fourfourtwo": 65
   },
   "latestHeadlines": [
     {
-      "id": 6204,
-      "title": "Is this the own goal of the season? Dundee stars involved in HORROR mix-up as backpass goes wrong - in stroke of fortune for stricken Celtic",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/is-this-the-own-goal-of-the-season-dundee-stars-involved-in-horro-6204.html",
+      "id": 6572,
+      "title": "JIMMY GLASS INTERVIEW: Carlisle cult hero on his latest life in football with FA Cup minnows Wimborne, his stint as a cabbie - and how his famous goal is like 'an albatross' around his neck",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/jimmy-glass-interview-carlisle-cult-hero-on-his-latest-life-in-fo-6572.html",
       "category": "General"
     },
     {
-      "id": 6203,
-      "title": "Aston Villa end seven-game winless streak with Everton triumph, Hull show survival capabilities as they draw with Nottingham Forest - and Bournemouth are finally stopped by Brighton!",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aston-villa-end-seven-game-winless-streak-with-everton-triumph-hu-6203.html",
+      "id": 6571,
+      "title": "Liverpool Confidential: The truth about Rio Ngumoha's links to Bayern Munich, Hugo Ekitike's injury return strategy and Reds snap up Senegal wonderkid",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/liverpool-confidential-the-truth-about-rio-ngumohas-links-to-baye-6571.html",
       "category": "General"
     },
     {
-      "id": 6202,
-      "title": "Revealed: Why Loum Tchaouna's Coventry future is in doubt just five months after £20m arrival - as Frank Lampard holds talks with absent star",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/revealed-why-loum-tchaounas-coventry-future-is-in-doubt-just-five-6202.html",
+      "id": 6570,
+      "title": "Industry News: Arsenal are playing in third gear when they should be out of sight - what's causing the problems that have 'p****d off' Mikel Arteta?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-arsenal-are-playing-in-third-gear-when-they-should--6570.html",
       "category": "General"
     },
     {
-      "id": 6201,
-      "title": "No identity, no consistency and no clue what they should be doing: How Jason Wilcox's reign left Man United in a mess on the pitch - THE BREAKDOWN",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/no-identity-no-consistency-and-no-clue-what-they-should-be-doing--6201.html",
+      "id": 6569,
+      "title": "Revealed: Man United face staggering '£350m loss of revenue' if relegated from the Premier League",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/revealed-man-united-face-staggering-350m-loss-of-revenue-if-releg-6569.html",
       "category": "General"
     },
     {
-      "id": 6200,
-      "title": "Ref chiefs FINALLY admit to Man City - VAR got it wrong: Viktor Gyokeres' last-gasp handball should have gone to review for possible penalty",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ref-chiefs-finally-admit-to-man-city-var-got-it-wrong-viktor-gyok-6200.html",
+      "id": 6568,
+      "title": "Meet the longest-serving boss in British football... a man who has outlasted six Prime Ministers, two Popes and 14 Rangers managers!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/meet-the-longest-serving-boss-in-british-football-a-man-who-has-o-6568.html",
       "category": "General"
     },
     {
-      "id": 6199,
-      "title": "Man United's January looks after sacking Jason Wilcox: The two transfer chiefs set for more power, club's wishlist and three players ready for exit as doomsday scenario looms",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-uniteds-january-looks-after-sacking-jason-wilcox-the-two-tran-6199.html",
+      "id": 6567,
+      "title": "Celtic forward Callum Osmand vows to bounce back stronger than ever as he faces up to another lengthy injury lay-off",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/celtic-forward-callum-osmand-vows-to-bounce-back-stronger-than-ev-6567.html",
       "category": "General"
     },
     {
-      "id": 6198,
-      "title": "As Premier League vultures circle, Daily Mail Sport asks: Where WOULD Celtic be without the brilliant Duran?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/as-premier-league-vultures-circle-daily-mail-sport-asks-where-wou-6198.html",
+      "id": 6566,
+      "title": "Tech Report: Celtic players 'don't have the headspace' to focus on ongoing unrest between supporters and club's board, indicates Scales",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-celtic-players-dont-have-the-headspace-to-focus-on-on-6566.html",
       "category": "General"
     },
     {
-      "id": 6197,
-      "title": "Former Chelsea and Arsenal star Jorginho to argue he 'mistakenly ingested his wife's medication' in bid to avoid four-year ban after positive drug test",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/former-chelsea-and-arsenal-star-jorginho-to-argue-he-mistakenly-i-6197.html",
+      "id": 6565,
+      "title": "Tottenham vs Fulham - Premier League: Spurs held to disappointing draw as Bergvall equaliser saves Roberto De Zerbi's side",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tottenham-vs-fulham-premier-league-spurs-held-to-disappointing-dr-6565.html",
       "category": "General"
     },
     {
-      "id": 6196,
-      "title": "Out of excuses and out of time, there was no case for the defence as Killie finally cut the cord with McCann",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/out-of-excuses-and-out-of-time-there-was-no-case-for-the-defence--6196.html",
+      "id": 6564,
+      "title": "Save our stadium! Man United fans to stage protest against plans to knock down Old Trafford and build £2bn 'Wembley of the North'- and say 82 PER CENT agree with them",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/save-our-stadium-man-united-fans-to-stage-protest-against-plans-t-6564.html",
       "category": "General"
     },
     {
-      "id": 6195,
-      "title": "Former Man United star Alex Telles breaks down in tears in live interview after being RELEGATED with three-time Brazilian champions",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/former-man-united-star-alex-telles-breaks-down-in-tears-in-live-i-6195.html",
+      "id": 6563,
+      "title": "Tech Report: Tottenham are four times more dangerous when James Maddison plays - this is how he became their saviour, and the flawed transfer strategy that means they can't win without him",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-tottenham-are-four-times-more-dangerous-when-james-ma-6563.html",
       "category": "General"
     }
   ]
