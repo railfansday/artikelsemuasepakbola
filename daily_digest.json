@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-07T17:59:16.708595",
-  "totalArticles": 1340,
+  "generatedAt": "2026-12-08T06:00:05.965210",
+  "totalArticles": 1309,
   "categoryBreakdown": {
-    "General": 1285,
-    "Business & Policy": 11,
-    "Gadgets": 34,
-    "EV & Auto": 7,
+    "General": 1256,
+    "Gadgets": 35,
+    "EV & Auto": 5,
+    "Business & Policy": 10,
     "AI & Tech": 3
   },
   "topSources": {
-    "Co": 251,
-    "Yahoo": 193,
-    "Dailymail": 158,
-    "Talksport": 124,
+    "Co": 237,
+    "Yahoo": 198,
+    "Dailymail": 152,
+    "Talksport": 128,
     "90min": 90,
     "Theguardian": 77,
-    "Football365": 76,
-    "Bulinews": 72,
-    "Football-italia": 70,
-    "Skysports": 70
+    "Football365": 73,
+    "Skysports": 68,
+    "Bulinews": 67,
+    "Football-italia": 61
   },
   "latestHeadlines": [
     {
-      "id": 5895,
-      "title": "Southampton- and Milan-linked Borussia Dortmund youngster suffers long-term injury",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/southampton-and-milan-linked-borussia-dortmund-youngster-suffers--5895.html",
+      "id": 6204,
+      "title": "Is this the own goal of the season? Dundee stars involved in HORROR mix-up as backpass goes wrong - in stroke of fortune for stricken Celtic",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/is-this-the-own-goal-of-the-season-dundee-stars-involved-in-horro-6204.html",
       "category": "General"
     },
     {
-      "id": 5894,
-      "title": "Industry News: Bayern could make €10m move for Union Berlin youngster in January with immediate first-team squad place planned",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bayern-could-make-10m-move-for-union-berlin-youngst-5894.html",
+      "id": 6203,
+      "title": "Aston Villa end seven-game winless streak with Everton triumph, Hull show survival capabilities as they draw with Nottingham Forest - and Bournemouth are finally stopped by Brighton!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aston-villa-end-seven-game-winless-streak-with-everton-triumph-hu-6203.html",
       "category": "General"
     },
     {
-      "id": 5893,
-      "title": "Bundesliga Team of the Week – Matchday 12",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bundesliga-team-of-the-week-matchday-12-5893.html",
+      "id": 6202,
+      "title": "Revealed: Why Loum Tchaouna's Coventry future is in doubt just five months after £20m arrival - as Frank Lampard holds talks with absent star",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/revealed-why-loum-tchaounas-coventry-future-is-in-doubt-just-five-6202.html",
       "category": "General"
     },
     {
-      "id": 5892,
-      "title": "Outgoing DFB chief slams Bayern over Musiala treatment and reveals World Cup incident",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/outgoing-dfb-chief-slams-bayern-over-musiala-treatment-and-reveal-5892.html",
+      "id": 6201,
+      "title": "No identity, no consistency and no clue what they should be doing: How Jason Wilcox's reign left Man United in a mess on the pitch - THE BREAKDOWN",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/no-identity-no-consistency-and-no-clue-what-they-should-be-doing--6201.html",
       "category": "General"
     },
     {
-      "id": 5891,
-      "title": "McGree and Peart-Harris missing for West Ham trip",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mcgree-and-peart-harris-missing-for-west-ham-trip-5891.html",
+      "id": 6200,
+      "title": "Ref chiefs FINALLY admit to Man City - VAR got it wrong: Viktor Gyokeres' last-gasp handball should have gone to review for possible penalty",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ref-chiefs-finally-admit-to-man-city-var-got-it-wrong-viktor-gyok-6200.html",
       "category": "General"
     },
     {
-      "id": 5890,
-      "title": "Tech Report: Maresca talks Rodri, Pedri, Lamine, Haaland, Flick ahead of Barcelona vs Manchester City: &#8216;They&#8217;re favourites in this competition&#8217;",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-maresca-talks-rodri-pedri-lamine-haaland-flick-ahead--5890.html",
+      "id": 6199,
+      "title": "Man United's January looks after sacking Jason Wilcox: The two transfer chiefs set for more power, club's wishlist and three players ready for exit as doomsday scenario looms",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-uniteds-january-looks-after-sacking-jason-wilcox-the-two-tran-6199.html",
       "category": "General"
     },
     {
-      "id": 5889,
-      "title": "Paderborn dealt major injury blow as key player faces months on the sidelines",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/paderborn-dealt-major-injury-blow-as-key-player-faces-months-on-t-5889.html",
+      "id": 6198,
+      "title": "As Premier League vultures circle, Daily Mail Sport asks: Where WOULD Celtic be without the brilliant Duran?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/as-premier-league-vultures-circle-daily-mail-sport-asks-where-wou-6198.html",
       "category": "General"
     },
     {
-      "id": 5888,
-      "title": "Breaking: Journalist suggests Liverpool need midfield addition in January",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-journalist-suggests-liverpool-need-midfield-addition-in--5888.html",
+      "id": 6197,
+      "title": "Former Chelsea and Arsenal star Jorginho to argue he 'mistakenly ingested his wife's medication' in bid to avoid four-year ban after positive drug test",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/former-chelsea-and-arsenal-star-jorginho-to-argue-he-mistakenly-i-6197.html",
       "category": "General"
     },
     {
-      "id": 5887,
-      "title": "Portsmouth's mentality is to 'bounce back' - Pack",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/portsmouths-mentality-is-to-bounce-back-pack-5887.html",
+      "id": 6196,
+      "title": "Out of excuses and out of time, there was no case for the defence as Killie finally cut the cord with McCann",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/out-of-excuses-and-out-of-time-there-was-no-case-for-the-defence--6196.html",
       "category": "General"
     },
     {
-      "id": 5886,
-      "title": "Déjà vu in Rotterdam? Feyenoord get familiar feeling as strong start turns into nine games without a win",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/dj-vu-in-rotterdam-feyenoord-get-familiar-feeling-as-strong-start-5886.html",
+      "id": 6195,
+      "title": "Former Man United star Alex Telles breaks down in tears in live interview after being RELEGATED with three-time Brazilian champions",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/former-man-united-star-alex-telles-breaks-down-in-tears-in-live-i-6195.html",
       "category": "General"
     }
   ]
