@@ -1,84 +1,85 @@
 {
-  "generatedAt": "2026-12-09T03:08:05.296876",
-  "totalArticles": 1297,
+  "generatedAt": "2026-12-09T19:47:14.993468",
+  "totalArticles": 1393,
   "categoryBreakdown": {
-    "General": 1245,
-    "EV & Auto": 6,
-    "Gadgets": 36,
-    "Business & Policy": 8,
+    "General": 1330,
+    "Business & Policy": 11,
+    "EV & Auto": 7,
+    "Gadgets": 42,
+    "Hardware & Chips": 1,
     "AI & Tech": 2
   },
   "topSources": {
     "Co": 225,
-    "Yahoo": 196,
-    "Dailymail": 157,
-    "Talksport": 108,
-    "Football365": 93,
+    "Yahoo": 215,
+    "Dailymail": 173,
+    "Talksport": 124,
+    "Football365": 94,
     "90min": 90,
-    "Theguardian": 78,
-    "Skysports": 67,
-    "Football-italia": 63,
-    "Bulinews": 57
+    "Bulinews": 82,
+    "Theguardian": 77,
+    "Fourfourtwo": 69,
+    "Skysports": 69
   },
   "latestHeadlines": [
     {
-      "id": 6869,
-      "title": "The Preview: Scottish Premiership survival scrap is only just beginning",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-preview-scottish-premiership-survival-scrap-is-only-just-begi-6869.html",
+      "id": 7262,
+      "title": "Manchester United manager Mauricio Pochettino opens up on past Chelsea interest in Antonio Nusa",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/manchester-united-manager-mauricio-pochettino-opens-up-on-past-ch-7262.html",
       "category": "General"
     },
     {
-      "id": 6868,
-      "title": "Rangers boss Derek McInnes desperate to lay down a marker against Hibs before cup final clash",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-boss-derek-mcinnes-desperate-to-lay-down-a-marker-against-6868.html",
+      "id": 7261,
+      "title": "Demichelis unhappy with refereeing after Manchester United draw: \"It should have been a red card!\"",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/demichelis-unhappy-with-refereeing-after-manchester-united-draw-i-7261.html",
       "category": "General"
     },
     {
-      "id": 6867,
-      "title": "Latest Update: Jota knows his injury-jinxed Celtic team-mate Osmand has a mountain to climb... but comeback star is ready to help him every step of the way",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-jota-knows-his-injury-jinxed-celtic-team-mate-osman-6867.html",
+      "id": 7260,
+      "title": "Baumgartner believes Manchester United's Heaven escaped a \"clear red card\"",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/baumgartner-believes-manchester-uniteds-heaven-escaped-a-clear-re-7260.html",
       "category": "General"
     },
     {
-      "id": 6866,
-      "title": "Breaking: Celtic boss Martin O'Neill rules out Haissem Hassan exit as January recruitment proposal is revealed",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-celtic-boss-martin-oneill-rules-out-haissem-hassan-exit--6866.html",
+      "id": 7259,
+      "title": "Ridle Baku pleased with Leipzig's performance against Man United but rues lack of end product",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ridle-baku-pleased-with-leipzigs-performance-against-man-united-b-7259.html",
       "category": "General"
     },
     {
-      "id": 6865,
-      "title": "Latest Update: Women's football power couple Beth Mead and Vivianne Miedema SPLIT after four years together - just months after Lioness joined the Dutch forward at Man City",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-womens-football-power-couple-beth-mead-and-vivianne-6865.html",
+      "id": 7258,
+      "title": "Upamecano insists Kompany is not to blame for Bayern's shock defeat: \"The coach's tactics were very good\"",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/upamecano-insists-kompany-is-not-to-blame-for-bayerns-shock-defea-7258.html",
       "category": "General"
     },
     {
-      "id": 6864,
-      "title": "'You only realise how special that was with time': KEVIN NOLAN on his Tyne-Wear hat-trick for Newcastle, fans still buying him drinks, his missing match ball, Alan Shearer's 'hit list' and the day Andy Carroll's car was set on fire on his drive",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/you-only-realise-how-special-that-was-with-time-kevin-nolan-on-hi-6864.html",
-      "category": "EV & Auto"
-    },
-    {
-      "id": 6863,
-      "title": "The hunt for Jason Wilcox's successor is on: Meet the seven leading contenders to take over as Man United's next director of football",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-hunt-for-jason-wilcoxs-successor-is-on-meet-the-seven-leading-6863.html",
+      "id": 7257,
+      "title": "Kimmich hoping for reduced suspension after admitting mistake",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/kimmich-hoping-for-reduced-suspension-after-admitting-mistake-7257.html",
       "category": "General"
     },
     {
-      "id": 6862,
-      "title": "Latest Update: Why Mauricio Pochettino has dropped Matheus Cunha and Bryan Mbeumo despite dismal Man United's struggles - and the reservations over two other stars ahead of crunch Coventry clash, writes CHRIS WHEELER",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-why-mauricio-pochettino-has-dropped-matheus-cunha-a-6862.html",
+      "id": 7256,
+      "title": "Breaking: Dortmund boss makes stance clear on Kobel's future amid links to PSG, Real Madrid and Chelsea",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-dortmund-boss-makes-stance-clear-on-kobels-future-amid-l-7256.html",
       "category": "General"
     },
     {
-      "id": 6861,
-      "title": "Industry News: Bayern Munich chiefs 'angry' at Joshua Kimmich after his public takedown of club's 'unacceptable' treatment of Jamal Musiala as row rumbles on",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bayern-munich-chiefs-angry-at-joshua-kimmich-after--6861.html",
+      "id": 7255,
+      "title": "Industry News: Bayern eye PSV star as potential alternative to Liverpool's Rio Ngumoha",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bayern-eye-psv-star-as-potential-alternative-to-liv-7255.html",
       "category": "General"
     },
     {
-      "id": 6860,
-      "title": "Is Derby County's Saudi takeover back on? Boxing supremo Turki Alalshikh 'to revive talks over deal for strugglers' - months after stunning club with last-minute pullout",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/is-derby-countys-saudi-takeover-back-on-boxing-supremo-turki-alal-6860.html",
+      "id": 7254,
+      "title": "HSV defender suffers shock long-term injury in training",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hsv-defender-suffers-shock-long-term-injury-in-training-7254.html",
+      "category": "General"
+    },
+    {
+      "id": 7253,
+      "title": "Borussia Dortmund prodigy reveals Serie A dream",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/borussia-dortmund-prodigy-reveals-serie-a-dream-7253.html",
       "category": "General"
     }
   ]
