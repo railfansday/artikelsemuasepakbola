@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-08T17:51:14.852426",
-  "totalArticles": 1368,
+  "generatedAt": "2026-12-09T03:08:05.296876",
+  "totalArticles": 1297,
   "categoryBreakdown": {
-    "General": 1311,
-    "Business & Policy": 8,
-    "Gadgets": 40,
+    "General": 1245,
     "EV & Auto": 6,
-    "AI & Tech": 3
+    "Gadgets": 36,
+    "Business & Policy": 8,
+    "AI & Tech": 2
   },
   "topSources": {
-    "Co": 244,
-    "Yahoo": 194,
+    "Co": 225,
+    "Yahoo": 196,
     "Dailymail": 157,
-    "Talksport": 136,
-    "Football365": 91,
+    "Talksport": 108,
+    "Football365": 93,
     "90min": 90,
-    "Bulinews": 79,
-    "Theguardian": 79,
-    "Football-italia": 67,
-    "Fourfourtwo": 65
+    "Theguardian": 78,
+    "Skysports": 67,
+    "Football-italia": 63,
+    "Bulinews": 57
   },
   "latestHeadlines": [
     {
-      "id": 6572,
-      "title": "JIMMY GLASS INTERVIEW: Carlisle cult hero on his latest life in football with FA Cup minnows Wimborne, his stint as a cabbie - and how his famous goal is like 'an albatross' around his neck",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/jimmy-glass-interview-carlisle-cult-hero-on-his-latest-life-in-fo-6572.html",
+      "id": 6869,
+      "title": "The Preview: Scottish Premiership survival scrap is only just beginning",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-preview-scottish-premiership-survival-scrap-is-only-just-begi-6869.html",
       "category": "General"
     },
     {
-      "id": 6571,
-      "title": "Liverpool Confidential: The truth about Rio Ngumoha's links to Bayern Munich, Hugo Ekitike's injury return strategy and Reds snap up Senegal wonderkid",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/liverpool-confidential-the-truth-about-rio-ngumohas-links-to-baye-6571.html",
+      "id": 6868,
+      "title": "Rangers boss Derek McInnes desperate to lay down a marker against Hibs before cup final clash",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-boss-derek-mcinnes-desperate-to-lay-down-a-marker-against-6868.html",
       "category": "General"
     },
     {
-      "id": 6570,
-      "title": "Industry News: Arsenal are playing in third gear when they should be out of sight - what's causing the problems that have 'p****d off' Mikel Arteta?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-arsenal-are-playing-in-third-gear-when-they-should--6570.html",
+      "id": 6867,
+      "title": "Latest Update: Jota knows his injury-jinxed Celtic team-mate Osmand has a mountain to climb... but comeback star is ready to help him every step of the way",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-jota-knows-his-injury-jinxed-celtic-team-mate-osman-6867.html",
       "category": "General"
     },
     {
-      "id": 6569,
-      "title": "Revealed: Man United face staggering '£350m loss of revenue' if relegated from the Premier League",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/revealed-man-united-face-staggering-350m-loss-of-revenue-if-releg-6569.html",
+      "id": 6866,
+      "title": "Breaking: Celtic boss Martin O'Neill rules out Haissem Hassan exit as January recruitment proposal is revealed",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-celtic-boss-martin-oneill-rules-out-haissem-hassan-exit--6866.html",
       "category": "General"
     },
     {
-      "id": 6568,
-      "title": "Meet the longest-serving boss in British football... a man who has outlasted six Prime Ministers, two Popes and 14 Rangers managers!",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/meet-the-longest-serving-boss-in-british-football-a-man-who-has-o-6568.html",
+      "id": 6865,
+      "title": "Latest Update: Women's football power couple Beth Mead and Vivianne Miedema SPLIT after four years together - just months after Lioness joined the Dutch forward at Man City",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-womens-football-power-couple-beth-mead-and-vivianne-6865.html",
       "category": "General"
     },
     {
-      "id": 6567,
-      "title": "Celtic forward Callum Osmand vows to bounce back stronger than ever as he faces up to another lengthy injury lay-off",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/celtic-forward-callum-osmand-vows-to-bounce-back-stronger-than-ev-6567.html",
+      "id": 6864,
+      "title": "'You only realise how special that was with time': KEVIN NOLAN on his Tyne-Wear hat-trick for Newcastle, fans still buying him drinks, his missing match ball, Alan Shearer's 'hit list' and the day Andy Carroll's car was set on fire on his drive",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/you-only-realise-how-special-that-was-with-time-kevin-nolan-on-hi-6864.html",
+      "category": "EV & Auto"
+    },
+    {
+      "id": 6863,
+      "title": "The hunt for Jason Wilcox's successor is on: Meet the seven leading contenders to take over as Man United's next director of football",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-hunt-for-jason-wilcoxs-successor-is-on-meet-the-seven-leading-6863.html",
       "category": "General"
     },
     {
-      "id": 6566,
-      "title": "Tech Report: Celtic players 'don't have the headspace' to focus on ongoing unrest between supporters and club's board, indicates Scales",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-celtic-players-dont-have-the-headspace-to-focus-on-on-6566.html",
+      "id": 6862,
+      "title": "Latest Update: Why Mauricio Pochettino has dropped Matheus Cunha and Bryan Mbeumo despite dismal Man United's struggles - and the reservations over two other stars ahead of crunch Coventry clash, writes CHRIS WHEELER",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-why-mauricio-pochettino-has-dropped-matheus-cunha-a-6862.html",
       "category": "General"
     },
     {
-      "id": 6565,
-      "title": "Tottenham vs Fulham - Premier League: Spurs held to disappointing draw as Bergvall equaliser saves Roberto De Zerbi's side",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tottenham-vs-fulham-premier-league-spurs-held-to-disappointing-dr-6565.html",
+      "id": 6861,
+      "title": "Industry News: Bayern Munich chiefs 'angry' at Joshua Kimmich after his public takedown of club's 'unacceptable' treatment of Jamal Musiala as row rumbles on",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bayern-munich-chiefs-angry-at-joshua-kimmich-after--6861.html",
       "category": "General"
     },
     {
-      "id": 6564,
-      "title": "Save our stadium! Man United fans to stage protest against plans to knock down Old Trafford and build £2bn 'Wembley of the North'- and say 82 PER CENT agree with them",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/save-our-stadium-man-united-fans-to-stage-protest-against-plans-t-6564.html",
-      "category": "General"
-    },
-    {
-      "id": 6563,
-      "title": "Tech Report: Tottenham are four times more dangerous when James Maddison plays - this is how he became their saviour, and the flawed transfer strategy that means they can't win without him",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-tottenham-are-four-times-more-dangerous-when-james-ma-6563.html",
+      "id": 6860,
+      "title": "Is Derby County's Saudi takeover back on? Boxing supremo Turki Alalshikh 'to revive talks over deal for strugglers' - months after stunning club with last-minute pullout",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/is-derby-countys-saudi-takeover-back-on-boxing-supremo-turki-alal-6860.html",
       "category": "General"
     }
   ]
