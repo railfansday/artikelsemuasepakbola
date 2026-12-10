@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-12-09T19:47:14.993468",
-  "totalArticles": 1393,
+  "generatedAt": "2026-12-10T12:16:54.945343",
+  "totalArticles": 1392,
   "categoryBreakdown": {
-    "General": 1330,
-    "Business & Policy": 11,
+    "General": 1321,
+    "Gadgets": 46,
+    "Business & Policy": 15,
     "EV & Auto": 7,
-    "Gadgets": 42,
     "Hardware & Chips": 1,
     "AI & Tech": 2
   },
   "topSources": {
-    "Co": 225,
-    "Yahoo": 215,
-    "Dailymail": 173,
-    "Talksport": 124,
-    "Football365": 94,
+    "Co": 249,
+    "Yahoo": 197,
+    "Dailymail": 164,
+    "Talksport": 111,
+    "Football365": 105,
     "90min": 90,
-    "Bulinews": 82,
-    "Theguardian": 77,
-    "Fourfourtwo": 69,
-    "Skysports": 69
+    "Bulinews": 75,
+    "Theguardian": 73,
+    "Football-italia": 71,
+    "Skysports": 71
   },
   "latestHeadlines": [
     {
-      "id": 7262,
-      "title": "Manchester United manager Mauricio Pochettino opens up on past Chelsea interest in Antonio Nusa",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/manchester-united-manager-mauricio-pochettino-opens-up-on-past-ch-7262.html",
+      "id": 7654,
+      "title": "Chelsea 3-0 Liverpool PLAYER RATINGS: Who cost the Reds with a schoolboy error? Which Blues star is one of the best ball-carriers in the league? And whose luck is still out?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/chelsea-3-0-liverpool-player-ratings-who-cost-the-reds-with-a-sch-7654.html",
       "category": "General"
     },
     {
-      "id": 7261,
-      "title": "Demichelis unhappy with refereeing after Manchester United draw: \"It should have been a red card!\"",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/demichelis-unhappy-with-refereeing-after-manchester-united-draw-i-7261.html",
+      "id": 7653,
+      "title": "The cruel twist of fate that saw Chilean sensation Sebastian Rozental's Rangers career derailed ONE MINUTE into his home debut",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-cruel-twist-of-fate-that-saw-chilean-sensation-sebastian-roze-7653.html",
       "category": "General"
     },
     {
-      "id": 7260,
-      "title": "Baumgartner believes Manchester United's Heaven escaped a \"clear red card\"",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/baumgartner-believes-manchester-uniteds-heaven-escaped-a-clear-re-7260.html",
+      "id": 7652,
+      "title": "Chelsea MAUL Liverpool: Andoni Iraola's side's backbone and character called into question in sobering Stamford Bridge defeat - Reds can NOT expect to mount a serious title challenge this season, writes RIATH AL-SAMARRAI",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/chelsea-maul-liverpool-andoni-iraolas-sides-backbone-and-characte-7652.html",
       "category": "General"
     },
     {
-      "id": 7259,
-      "title": "Ridle Baku pleased with Leipzig's performance against Man United but rues lack of end product",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ridle-baku-pleased-with-leipzigs-performance-against-man-united-b-7259.html",
+      "id": 7651,
+      "title": "Man United 3-1 Coventry PLAYER RATINGS: Who delivered their best performance for the club? Which star indicated the same fume as the protestors? And how did Mason Mount fare on rare start?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-3-1-coventry-player-ratings-who-delivered-their-best-p-7651.html",
       "category": "General"
     },
     {
-      "id": 7258,
-      "title": "Upamecano insists Kompany is not to blame for Bayern's shock defeat: \"The coach's tactics were very good\"",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/upamecano-insists-kompany-is-not-to-blame-for-bayerns-shock-defea-7258.html",
+      "id": 7650,
+      "title": "ST MIRREN 0 HEARTS 5: Vrancken's demolition men strike again to batter Buddies and maintain free-scoring run",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/st-mirren-0-hearts-5-vranckens-demolition-men-strike-again-to-bat-7650.html",
       "category": "General"
     },
     {
-      "id": 7257,
-      "title": "Kimmich hoping for reduced suspension after admitting mistake",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/kimmich-hoping-for-reduced-suspension-after-admitting-mistake-7257.html",
+      "id": 7649,
+      "title": "Lucy Bronze's last dance, Chloe Kelly sweating and a goalkeeper dilemma: Who makes Daily Mail Sport's England World Cup squad after the Lionesses sealed qualification for Brazil 2027?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/lucy-bronzes-last-dance-chloe-kelly-sweating-and-a-goalkeeper-dil-7649.html",
       "category": "General"
     },
     {
-      "id": 7256,
-      "title": "Breaking: Dortmund boss makes stance clear on Kobel's future amid links to PSG, Real Madrid and Chelsea",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-dortmund-boss-makes-stance-clear-on-kobels-future-amid-l-7256.html",
+      "id": 7648,
+      "title": "Vrancken delighted to see his players get the message after improved second-half display brings goal blitz",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/vrancken-delighted-to-see-his-players-get-the-message-after-impro-7648.html",
       "category": "General"
     },
     {
-      "id": 7255,
-      "title": "Industry News: Bayern eye PSV star as potential alternative to Liverpool's Rio Ngumoha",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-bayern-eye-psv-star-as-potential-alternative-to-liv-7255.html",
+      "id": 7647,
+      "title": "Latest Update: 'I don't care if they are champions!': Antonin Kinsky insists Tottenham must 'focus on ourselves' and not bitter rivals Arsenal - as they look to end miserable north London derby run",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-i-dont-care-if-they-are-champions-antonin-kinsky-in-7647.html",
       "category": "General"
     },
     {
-      "id": 7254,
-      "title": "HSV defender suffers shock long-term injury in training",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hsv-defender-suffers-shock-long-term-injury-in-training-7254.html",
+      "id": 7646,
+      "title": "Crystal Palace suffer dramatic late collapse for second time in a week after conceding THREE times in final 11 minutes to draw with Aston Villa - as Unai Emery's side transform the boos into cheers yet again, writes JAMES SHARPE",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/crystal-palace-suffer-dramatic-late-collapse-for-second-time-in-a-7646.html",
       "category": "General"
     },
     {
-      "id": 7253,
-      "title": "Borussia Dortmund prodigy reveals Serie A dream",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/borussia-dortmund-prodigy-reveals-serie-a-dream-7253.html",
+      "id": 7645,
+      "title": "Bees deliver sting in the tail as Igor Thiago gleefully snatches late point for Brentford after comical sequence of Man City defending, writes MATT BARLOW",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bees-deliver-sting-in-the-tail-as-igor-thiago-gleefully-snatches--7645.html",
       "category": "General"
     }
   ]
