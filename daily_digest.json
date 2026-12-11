@@ -1,85 +1,85 @@
 {
-  "generatedAt": "2026-12-10T12:16:54.945343",
-  "totalArticles": 1392,
+  "generatedAt": "2026-12-11T08:48:46.265955",
+  "totalArticles": 1376,
   "categoryBreakdown": {
-    "General": 1321,
-    "Gadgets": 46,
-    "Business & Policy": 15,
-    "EV & Auto": 7,
+    "General": 1312,
+    "Business & Policy": 17,
+    "Gadgets": 38,
+    "EV & Auto": 6,
     "Hardware & Chips": 1,
     "AI & Tech": 2
   },
   "topSources": {
-    "Co": 249,
-    "Yahoo": 197,
-    "Dailymail": 164,
-    "Talksport": 111,
-    "Football365": 105,
+    "Co": 238,
+    "Yahoo": 194,
+    "Dailymail": 157,
+    "Talksport": 117,
+    "Football365": 95,
     "90min": 90,
-    "Bulinews": 75,
-    "Theguardian": 73,
-    "Football-italia": 71,
-    "Skysports": 71
+    "Bulinews": 87,
+    "Theguardian": 76,
+    "Skysports": 72,
+    "Football-italia": 71
   },
   "latestHeadlines": [
     {
-      "id": 7654,
-      "title": "Chelsea 3-0 Liverpool PLAYER RATINGS: Who cost the Reds with a schoolboy error? Which Blues star is one of the best ball-carriers in the league? And whose luck is still out?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/chelsea-3-0-liverpool-player-ratings-who-cost-the-reds-with-a-sch-7654.html",
+      "id": 8030,
+      "title": "What’s next For Bayern and Kane after contract extension?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/whats-next-for-bayern-and-kane-after-contract-extension-8030.html",
       "category": "General"
     },
     {
-      "id": 7653,
-      "title": "The cruel twist of fate that saw Chilean sensation Sebastian Rozental's Rangers career derailed ONE MINUTE into his home debut",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-cruel-twist-of-fate-that-saw-chilean-sensation-sebastian-roze-7653.html",
+      "id": 8029,
+      "title": "Tech Report: Bundesliga market value update: Olise makes history, Nusa leads the risers, Musiala falls",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-bundesliga-market-value-update-olise-makes-history-nu-8029.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 8028,
+      "title": "DFB reveals decision on Bayern's appeal against Joshua Kimmich's ban",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/dfb-reveals-decision-on-bayerns-appeal-against-joshua-kimmichs-ba-8028.html",
       "category": "General"
     },
     {
-      "id": 7652,
-      "title": "Chelsea MAUL Liverpool: Andoni Iraola's side's backbone and character called into question in sobering Stamford Bridge defeat - Reds can NOT expect to mount a serious title challenge this season, writes RIATH AL-SAMARRAI",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/chelsea-maul-liverpool-andoni-iraolas-sides-backbone-and-characte-7652.html",
+      "id": 8027,
+      "title": "Latest Update: Bundesliga Fantasy Show – Matchday 13: Must-haves, differentials & listener questions",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-bundesliga-fantasy-show-matchday-13-must-haves-diff-8027.html",
       "category": "General"
     },
     {
-      "id": 7651,
-      "title": "Man United 3-1 Coventry PLAYER RATINGS: Who delivered their best performance for the club? Which star indicated the same fume as the protestors? And how did Mason Mount fare on rare start?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-3-1-coventry-player-ratings-who-delivered-their-best-p-7651.html",
+      "id": 8026,
+      "title": "Latest Update: Baum tight-lipped on squad health as Augsburg prepare for Dortmund trip",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-baum-tight-lipped-on-squad-health-as-augsburg-prepa-8026.html",
       "category": "General"
     },
     {
-      "id": 7650,
-      "title": "ST MIRREN 0 HEARTS 5: Vrancken's demolition men strike again to batter Buddies and maintain free-scoring run",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/st-mirren-0-hearts-5-vranckens-demolition-men-strike-again-to-bat-7650.html",
+      "id": 8025,
+      "title": "RB Leipzig boss hails Nusa’s growing recognition following €25m market value increase",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rb-leipzig-boss-hails-nusas-growing-recognition-following-25m-mar-8025.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 8024,
+      "title": "Olise misses Bayern training ahead of Hoffenheim trip",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/olise-misses-bayern-training-ahead-of-hoffenheim-trip-8024.html",
       "category": "General"
     },
     {
-      "id": 7649,
-      "title": "Lucy Bronze's last dance, Chloe Kelly sweating and a goalkeeper dilemma: Who makes Daily Mail Sport's England World Cup squad after the Lionesses sealed qualification for Brazil 2027?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/lucy-bronzes-last-dance-chloe-kelly-sweating-and-a-goalkeeper-dil-7649.html",
+      "id": 8023,
+      "title": "Latest Update: Füllkrug named Bundesliga Player of the Month for November",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-fllkrug-named-bundesliga-player-of-the-month-for-no-8023.html",
       "category": "General"
     },
     {
-      "id": 7648,
-      "title": "Vrancken delighted to see his players get the message after improved second-half display brings goal blitz",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/vrancken-delighted-to-see-his-players-get-the-message-after-impro-7648.html",
+      "id": 8022,
+      "title": "Borussia Dortmund vs. FC Augsburg preview: Injury-hit hosts face tricky test",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/borussia-dortmund-vs-fc-augsburg-preview-injury-hit-hosts-face-tr-8022.html",
       "category": "General"
     },
     {
-      "id": 7647,
-      "title": "Latest Update: 'I don't care if they are champions!': Antonin Kinsky insists Tottenham must 'focus on ourselves' and not bitter rivals Arsenal - as they look to end miserable north London derby run",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-i-dont-care-if-they-are-champions-antonin-kinsky-in-7647.html",
-      "category": "General"
-    },
-    {
-      "id": 7646,
-      "title": "Crystal Palace suffer dramatic late collapse for second time in a week after conceding THREE times in final 11 minutes to draw with Aston Villa - as Unai Emery's side transform the boos into cheers yet again, writes JAMES SHARPE",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/crystal-palace-suffer-dramatic-late-collapse-for-second-time-in-a-7646.html",
-      "category": "General"
-    },
-    {
-      "id": 7645,
-      "title": "Bees deliver sting in the tail as Igor Thiago gleefully snatches late point for Brentford after comical sequence of Man City defending, writes MATT BARLOW",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bees-deliver-sting-in-the-tail-as-igor-thiago-gleefully-snatches--7645.html",
+      "id": 8021,
+      "title": "Latest Update: Hamburger SV vs. Schalke 04 preview: First Bundesliga meeting since 2018",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-hamburger-sv-vs-schalke-04-preview-first-bundesliga-8021.html",
       "category": "General"
     }
   ]
