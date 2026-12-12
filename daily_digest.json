@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-12T04:53:58.096851",
-  "totalArticles": 1435,
+  "generatedAt": "2026-12-12T21:22:28.899551",
+  "totalArticles": 1366,
   "categoryBreakdown": {
-    "General": 1372,
+    "General": 1305,
+    "Business & Policy": 19,
+    "EV & Auto": 6,
     "Gadgets": 34,
-    "Business & Policy": 23,
-    "AI & Tech": 2,
-    "EV & Auto": 4
+    "AI & Tech": 2
   },
   "topSources": {
-    "Co": 241,
+    "Co": 211,
     "Yahoo": 190,
-    "Dailymail": 159,
-    "Talksport": 123,
-    "Bulinews": 110,
-    "Football365": 108,
+    "Dailymail": 173,
+    "Talksport": 114,
+    "Bulinews": 104,
     "90min": 90,
-    "Theguardian": 80,
-    "Football-italia": 74,
-    "Fourfourtwo": 71
+    "Football365": 85,
+    "Theguardian": 81,
+    "Football-italia": 72,
+    "Skysports": 66
   },
   "latestHeadlines": [
     {
-      "id": 8465,
-      "title": "Inside the week that saw Xabi Alonso go from sackable to backable: How Spaniard turned Chelsea's form around, from 'aggression' emphasis to the vital role of his substitutes",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/inside-the-week-that-saw-xabi-alonso-go-from-sackable-to-backable-8465.html",
+      "id": 8831,
+      "title": "RB Leipzig's £100m man Antonio Nusa on taking on Man United, interest from Arsenal and PSG, his failed Premier League move - and plans to learn the piano!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rb-leipzigs-100m-man-antonio-nusa-on-taking-on-man-united-interes-8831.html",
       "category": "General"
     },
     {
-      "id": 8464,
-      "title": "Kabore is now in tune with his team-mates... and it's music to the ears of Hearts fans!",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/kabore-is-now-in-tune-with-his-team-mates-and-its-music-to-the-ea-8464.html",
+      "id": 8830,
+      "title": "2. Bundesliga preview: VfL Osnabrück vs. FC St. Pauli",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/2-bundesliga-preview-vfl-osnabrck-vs-fc-st-pauli-8830.html",
       "category": "General"
     },
     {
-      "id": 8463,
-      "title": "Tottenham 1-1 Arsenal PLAYER RATINGS: Which Gunners star 'underwhelmed' once again? Who 'continually failed' in his duties? And which Spurs man had his best match in a long time?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tottenham-1-1-arsenal-player-ratings-which-gunners-star-underwhel-8463.html",
+      "id": 8829,
+      "title": "Pep Guardiola swerves Man City heat as he faces calls to condemn the 'lying cheats' he worked with for years - hiding in Abu Dhabi instead",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/pep-guardiola-swerves-man-city-heat-as-he-faces-calls-to-condemn--8829.html",
       "category": "General"
     },
     {
-      "id": 8462,
-      "title": "Latest Update: Roberto De Zerbi APOLOGISES to Mikel Arteta after appearing to anger Arsenal boss by celebrating Spurs goal in front of Arsenal bench: 'I made a mistake'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-roberto-de-zerbi-apologises-to-mikel-arteta-after-a-8462.html",
+      "id": 8828,
+      "title": "2. Bundesliga preview: VfL Bochum vs. 1. FC Heidenheim",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/2-bundesliga-preview-vfl-bochum-vs-1-fc-heidenheim-8828.html",
       "category": "General"
     },
     {
-      "id": 8461,
-      "title": "Five things to look out for on Bundesliga Matchday 13",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/five-things-to-look-out-for-on-bundesliga-matchday-13-8461.html",
+      "id": 8827,
+      "title": "Man United protesters turn up at CEO Omar Berrada's security-guarded home, as they threaten 'there will be no more home matches' with more to come after training ground block-in",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-protesters-turn-up-at-ceo-omar-berradas-security-guard-8827.html",
+      "category": "Business & Policy"
+    },
+    {
+      "id": 8826,
+      "title": "Olise played with \"a lot of pain\" recently, Kompany hints at Gnabry return for Hoffenheim",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/olise-played-with-a-lot-of-pain-recently-kompany-hints-at-gnabry--8826.html",
       "category": "General"
     },
     {
-      "id": 8460,
-      "title": "Latest Update: Brian Scovell, the Daily Mail's legendary former senior football and cricket writer, dies aged 91",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-brian-scovell-the-daily-mails-legendary-former-seni-8460.html",
+      "id": 8825,
+      "title": "Norwich boss Philippe Clement takes 'medical leave of absence': Belgian, 52, returns home for further investigations 'under supervision of experts' after missing Wrexham draw",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/norwich-boss-philippe-clement-takes-medical-leave-of-absence-belg-8825.html",
       "category": "General"
     },
     {
-      "id": 8459,
-      "title": "Fantasy Bundesliga: Scout squads for Matchday 13",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fantasy-bundesliga-scout-squads-for-matchday-13-8459.html",
+      "id": 8824,
+      "title": "Industry News: Harry Kane, Jude Bellingham, and Bukayo Saka in running for top prize - as voting for Globe Soccer Awards hots up ahead of glitzy Dubai ceremony later this month",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-harry-kane-jude-bellingham-and-bukayo-saka-in-runni-8824.html",
       "category": "General"
     },
     {
-      "id": 8458,
-      "title": "Sebastien Pocognoli's Scotland to face Denmark and Switzerland in Euro 2028 qualifying campaign",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/sebastien-pocognolis-scotland-to-face-denmark-and-switzerland-in--8458.html",
+      "id": 8823,
+      "title": "Freiburg marksman Matanović catches the eye of Juventus",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/freiburg-marksman-matanovi-catches-the-eye-of-juventus-8823.html",
       "category": "General"
     },
     {
-      "id": 8457,
-      "title": "Alvaro Arbeloa is left seething with Josh King injury - as Everton fans boo team off after Fulham draw: 'If I say what I think, they'll send me back to Spain'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/alvaro-arbeloa-is-left-seething-with-josh-king-injury-as-everton--8457.html",
-      "category": "General"
-    },
-    {
-      "id": 8456,
-      "title": "Leverkusen boss gives revision on Schick after injury scare and substitution",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/leverkusen-boss-gives-revision-on-schick-after-injury-scare-and-s-8456.html",
+      "id": 8822,
+      "title": "Man United's protesting fans should be applauded for standing up to their owners, not derided - one day this battle will come for your club too, writes OLIVER HOLT",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-uniteds-protesting-fans-should-be-applauded-for-standing-up-t-8822.html",
       "category": "General"
     }
   ]
