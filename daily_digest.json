@@ -1,85 +1,84 @@
 {
-  "generatedAt": "2026-12-11T08:48:46.265955",
-  "totalArticles": 1376,
+  "generatedAt": "2026-12-12T04:53:58.096851",
+  "totalArticles": 1435,
   "categoryBreakdown": {
-    "General": 1312,
-    "Business & Policy": 17,
-    "Gadgets": 38,
-    "EV & Auto": 6,
-    "Hardware & Chips": 1,
-    "AI & Tech": 2
+    "General": 1372,
+    "Gadgets": 34,
+    "Business & Policy": 23,
+    "AI & Tech": 2,
+    "EV & Auto": 4
   },
   "topSources": {
-    "Co": 238,
-    "Yahoo": 194,
-    "Dailymail": 157,
-    "Talksport": 117,
-    "Football365": 95,
+    "Co": 241,
+    "Yahoo": 190,
+    "Dailymail": 159,
+    "Talksport": 123,
+    "Bulinews": 110,
+    "Football365": 108,
     "90min": 90,
-    "Bulinews": 87,
-    "Theguardian": 76,
-    "Skysports": 72,
-    "Football-italia": 71
+    "Theguardian": 80,
+    "Football-italia": 74,
+    "Fourfourtwo": 71
   },
   "latestHeadlines": [
     {
-      "id": 8030,
-      "title": "What’s next For Bayern and Kane after contract extension?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/whats-next-for-bayern-and-kane-after-contract-extension-8030.html",
+      "id": 8465,
+      "title": "Inside the week that saw Xabi Alonso go from sackable to backable: How Spaniard turned Chelsea's form around, from 'aggression' emphasis to the vital role of his substitutes",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/inside-the-week-that-saw-xabi-alonso-go-from-sackable-to-backable-8465.html",
       "category": "General"
     },
     {
-      "id": 8029,
-      "title": "Tech Report: Bundesliga market value update: Olise makes history, Nusa leads the risers, Musiala falls",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-bundesliga-market-value-update-olise-makes-history-nu-8029.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 8028,
-      "title": "DFB reveals decision on Bayern's appeal against Joshua Kimmich's ban",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/dfb-reveals-decision-on-bayerns-appeal-against-joshua-kimmichs-ba-8028.html",
+      "id": 8464,
+      "title": "Kabore is now in tune with his team-mates... and it's music to the ears of Hearts fans!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/kabore-is-now-in-tune-with-his-team-mates-and-its-music-to-the-ea-8464.html",
       "category": "General"
     },
     {
-      "id": 8027,
-      "title": "Latest Update: Bundesliga Fantasy Show – Matchday 13: Must-haves, differentials & listener questions",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-bundesliga-fantasy-show-matchday-13-must-haves-diff-8027.html",
+      "id": 8463,
+      "title": "Tottenham 1-1 Arsenal PLAYER RATINGS: Which Gunners star 'underwhelmed' once again? Who 'continually failed' in his duties? And which Spurs man had his best match in a long time?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tottenham-1-1-arsenal-player-ratings-which-gunners-star-underwhel-8463.html",
       "category": "General"
     },
     {
-      "id": 8026,
-      "title": "Latest Update: Baum tight-lipped on squad health as Augsburg prepare for Dortmund trip",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-baum-tight-lipped-on-squad-health-as-augsburg-prepa-8026.html",
+      "id": 8462,
+      "title": "Latest Update: Roberto De Zerbi APOLOGISES to Mikel Arteta after appearing to anger Arsenal boss by celebrating Spurs goal in front of Arsenal bench: 'I made a mistake'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-roberto-de-zerbi-apologises-to-mikel-arteta-after-a-8462.html",
       "category": "General"
     },
     {
-      "id": 8025,
-      "title": "RB Leipzig boss hails Nusa’s growing recognition following €25m market value increase",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rb-leipzig-boss-hails-nusas-growing-recognition-following-25m-mar-8025.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 8024,
-      "title": "Olise misses Bayern training ahead of Hoffenheim trip",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/olise-misses-bayern-training-ahead-of-hoffenheim-trip-8024.html",
+      "id": 8461,
+      "title": "Five things to look out for on Bundesliga Matchday 13",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/five-things-to-look-out-for-on-bundesliga-matchday-13-8461.html",
       "category": "General"
     },
     {
-      "id": 8023,
-      "title": "Latest Update: Füllkrug named Bundesliga Player of the Month for November",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-fllkrug-named-bundesliga-player-of-the-month-for-no-8023.html",
+      "id": 8460,
+      "title": "Latest Update: Brian Scovell, the Daily Mail's legendary former senior football and cricket writer, dies aged 91",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-brian-scovell-the-daily-mails-legendary-former-seni-8460.html",
       "category": "General"
     },
     {
-      "id": 8022,
-      "title": "Borussia Dortmund vs. FC Augsburg preview: Injury-hit hosts face tricky test",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/borussia-dortmund-vs-fc-augsburg-preview-injury-hit-hosts-face-tr-8022.html",
+      "id": 8459,
+      "title": "Fantasy Bundesliga: Scout squads for Matchday 13",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fantasy-bundesliga-scout-squads-for-matchday-13-8459.html",
       "category": "General"
     },
     {
-      "id": 8021,
-      "title": "Latest Update: Hamburger SV vs. Schalke 04 preview: First Bundesliga meeting since 2018",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-hamburger-sv-vs-schalke-04-preview-first-bundesliga-8021.html",
+      "id": 8458,
+      "title": "Sebastien Pocognoli's Scotland to face Denmark and Switzerland in Euro 2028 qualifying campaign",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/sebastien-pocognolis-scotland-to-face-denmark-and-switzerland-in--8458.html",
+      "category": "General"
+    },
+    {
+      "id": 8457,
+      "title": "Alvaro Arbeloa is left seething with Josh King injury - as Everton fans boo team off after Fulham draw: 'If I say what I think, they'll send me back to Spain'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/alvaro-arbeloa-is-left-seething-with-josh-king-injury-as-everton--8457.html",
+      "category": "General"
+    },
+    {
+      "id": 8456,
+      "title": "Leverkusen boss gives revision on Schick after injury scare and substitution",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/leverkusen-boss-gives-revision-on-schick-after-injury-scare-and-s-8456.html",
       "category": "General"
     }
   ]
