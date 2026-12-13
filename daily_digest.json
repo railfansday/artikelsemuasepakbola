@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-12T21:22:28.899551",
-  "totalArticles": 1366,
+  "generatedAt": "2026-12-13T10:59:15.851282",
+  "totalArticles": 1283,
   "categoryBreakdown": {
-    "General": 1305,
-    "Business & Policy": 19,
-    "EV & Auto": 6,
-    "Gadgets": 34,
+    "General": 1227,
+    "Business & Policy": 17,
+    "Gadgets": 32,
+    "EV & Auto": 5,
     "AI & Tech": 2
   },
   "topSources": {
-    "Co": 211,
-    "Yahoo": 190,
-    "Dailymail": 173,
-    "Talksport": 114,
-    "Bulinews": 104,
+    "Yahoo": 187,
+    "Co": 180,
+    "Dailymail": 161,
+    "Talksport": 117,
+    "Bulinews": 93,
     "90min": 90,
-    "Football365": 85,
-    "Theguardian": 81,
-    "Football-italia": 72,
-    "Skysports": 66
+    "Football365": 75,
+    "Theguardian": 70,
+    "Football-italia": 68,
+    "Skysports": 65
   },
   "latestHeadlines": [
     {
-      "id": 8831,
-      "title": "RB Leipzig's £100m man Antonio Nusa on taking on Man United, interest from Arsenal and PSG, his failed Premier League move - and plans to learn the piano!",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rb-leipzigs-100m-man-antonio-nusa-on-taking-on-man-united-interes-8831.html",
+      "id": 9114,
+      "title": "Robert Lewandowski drops \"we'll talk soon\" hint and adds pressure to Barcelona drama",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/robert-lewandowski-drops-well-talk-soon-hint-and-adds-pressure-to-9114.html",
       "category": "General"
     },
     {
-      "id": 8830,
-      "title": "2. Bundesliga preview: VfL Osnabrück vs. FC St. Pauli",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/2-bundesliga-preview-vfl-osnabrck-vs-fc-st-pauli-8830.html",
+      "id": 9113,
+      "title": "James Rodriguez raises suspicions at Minnesota United: \"They don't need him... he's a PR man\"",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/james-rodriguez-raises-suspicions-at-minnesota-united-they-dont-n-9113.html",
       "category": "General"
     },
     {
-      "id": 8829,
-      "title": "Pep Guardiola swerves Man City heat as he faces calls to condemn the 'lying cheats' he worked with for years - hiding in Abu Dhabi instead",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/pep-guardiola-swerves-man-city-heat-as-he-faces-calls-to-condemn--8829.html",
+      "id": 9112,
+      "title": "Breaking: Flick sends message to Lamine Yamal: 'Learn from this' ahead of World Cup journey",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-flick-sends-message-to-lamine-yamal-learn-from-this-ahea-9112.html",
       "category": "General"
     },
     {
-      "id": 8828,
-      "title": "2. Bundesliga preview: VfL Bochum vs. 1. FC Heidenheim",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/2-bundesliga-preview-vfl-bochum-vs-1-fc-heidenheim-8828.html",
+      "id": 9111,
+      "title": "Bellerín eliminates Madrid from the LaLiga title race in the 94th minute",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bellern-eliminates-madrid-from-the-laliga-title-race-in-the-94th--9111.html",
       "category": "General"
     },
     {
-      "id": 8827,
-      "title": "Man United protesters turn up at CEO Omar Berrada's security-guarded home, as they threaten 'there will be no more home matches' with more to come after training ground block-in",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-united-protesters-turn-up-at-ceo-omar-berradas-security-guard-8827.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 8826,
-      "title": "Olise played with \"a lot of pain\" recently, Kompany hints at Gnabry return for Hoffenheim",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/olise-played-with-a-lot-of-pain-recently-kompany-hints-at-gnabry--8826.html",
+      "id": 9110,
+      "title": "Industry News: River Plate win 🇦🇷 title and oust Brazilian club from Libertadores Pot 1",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-river-plate-win-title-and-oust-brazilian-club-from--9110.html",
       "category": "General"
     },
     {
-      "id": 8825,
-      "title": "Norwich boss Philippe Clement takes 'medical leave of absence': Belgian, 52, returns home for further investigations 'under supervision of experts' after missing Wrexham draw",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/norwich-boss-philippe-clement-takes-medical-leave-of-absence-belg-8825.html",
+      "id": 9109,
+      "title": "🔴 One place left: see the pots for the 2027 Libertadores draw",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/one-place-left-see-the-pots-for-the-2027-libertadores-draw-9109.html",
       "category": "General"
     },
     {
-      "id": 8824,
-      "title": "Industry News: Harry Kane, Jude Bellingham, and Bukayo Saka in running for top prize - as voting for Globe Soccer Awards hots up ahead of glitzy Dubai ceremony later this month",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/industry-news-harry-kane-jude-bellingham-and-bukayo-saka-in-runni-8824.html",
+      "id": 9108,
+      "title": "Totti praises Svilar: &#8220;He gives you 20-30 points.&#8221;",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/totti-praises-svilar-8220he-gives-you-20-30-points8221-9108.html",
       "category": "General"
     },
     {
-      "id": 8823,
-      "title": "Freiburg marksman Matanović catches the eye of Juventus",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/freiburg-marksman-matanovi-catches-the-eye-of-juventus-8823.html",
+      "id": 9107,
+      "title": "Latest Update: The other Argentinian soccer player who is causing a major buzz in the MLS",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-the-other-argentinian-soccer-player-who-is-causing--9107.html",
       "category": "General"
     },
     {
-      "id": 8822,
-      "title": "Man United's protesting fans should be applauded for standing up to their owners, not derided - one day this battle will come for your club too, writes OLIVER HOLT",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-uniteds-protesting-fans-should-be-applauded-for-standing-up-t-8822.html",
+      "id": 9106,
+      "title": "Real Madrid's pride at stake ahead of 2026 Clasico against Barcelona",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/real-madrids-pride-at-stake-ahead-of-2026-clasico-against-barcelo-9106.html",
+      "category": "General"
+    },
+    {
+      "id": 9105,
+      "title": "CELTIC 5 ST JOHNSTONE 1: Forrest equals record but sluggish Bhoys need a little bit of luck to see off Saints",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/celtic-5-st-johnstone-1-forrest-equals-record-but-sluggish-bhoys--9105.html",
       "category": "General"
     }
   ]
