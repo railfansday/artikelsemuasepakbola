@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-16T10:41:30.882718",
-  "totalArticles": 1351,
+  "generatedAt": "2026-12-16T20:39:55.761565",
+  "totalArticles": 1336,
   "categoryBreakdown": {
-    "General": 1289,
-    "Business & Policy": 17,
-    "Gadgets": 36,
-    "AI & Tech": 4,
-    "EV & Auto": 5
+    "Business & Policy": 20,
+    "General": 1266,
+    "EV & Auto": 5,
+    "Gadgets": 41,
+    "AI & Tech": 4
   },
   "topSources": {
-    "Co": 225,
-    "Yahoo": 190,
-    "Dailymail": 164,
-    "Talksport": 124,
+    "Co": 208,
+    "Yahoo": 192,
+    "Dailymail": 165,
+    "Talksport": 131,
     "Football365": 103,
     "90min": 90,
-    "Bulinews": 83,
-    "Theguardian": 73,
-    "Skysports": 69,
+    "Bulinews": 78,
+    "Skysports": 70,
+    "Theguardian": 70,
     "Football-italia": 66
   },
   "latestHeadlines": [
     {
-      "id": 10598,
-      "title": "Tech Report: I went to the 2026 World Cup expecting ICE officers on every corner... but this is the real truth behind the most controversial tournament in history",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-i-went-to-the-2026-world-cup-expecting-ice-officers-o-10598.html",
-      "category": "General"
-    },
-    {
-      "id": 10597,
-      "title": "Socceroos captain Jackson Irvine slammed over Gaza documentary post just days before Bondi Beach attack anniversary",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/socceroos-captain-jackson-irvine-slammed-over-gaza-documentary-po-10597.html",
-      "category": "General"
-    },
-    {
-      "id": 10596,
-      "title": "The key areas of concern for Mikel Arteta amid Arsenal's slump: A misfiring frontline after stark mistake in transfer market, the gaping hole in midfield and the star who should be dropped, writes ISAAN KHAN",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-key-areas-of-concern-for-mikel-arteta-amid-arsenals-slump-a-m-10596.html",
+      "id": 10934,
+      "title": "Latest Update: Liverpool Confidential: Inside the Ryan Gravenberch injury mystery, tug of war over wonderkid Luca Eden, and how Reds' gambles in the transfer market are hurting Andoni Iraola",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-liverpool-confidential-inside-the-ryan-gravenberch--10934.html",
       "category": "Business & Policy"
     },
     {
-      "id": 10595,
-      "title": "Real Madrid's mockery of Arsenal: Jose Mourinho slyly digs at old foe Arsene Wenger - while Bernardo Silva gestures to fans about his Man City titles during 4-2 beating",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/real-madrids-mockery-of-arsenal-jose-mourinho-slyly-digs-at-old-f-10595.html",
+      "id": 10933,
+      "title": "Arsenal transfer briefing: The eight forwards on January shortlist from £50m Morocco winger to AC Milan breakout star and Shakhtar's Brazil duo - and why going back for Vinicius Junior is off the table",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-transfer-briefing-the-eight-forwards-on-january-shortlist-10933.html",
       "category": "General"
     },
     {
-      "id": 10594,
-      "title": "FIFA 'quietly drops its peace prize' after Trump was named its first recipient last year",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fifa-quietly-drops-its-peace-prize-after-trump-was-named-its-firs-10594.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 10593,
-      "title": "Former Man United striker Radamel Falcao opens up on Louis van Gaal's 'very strange' decision to drop striker - and why he joined club at wrong time",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/former-man-united-striker-radamel-falcao-opens-up-on-louis-van-ga-10593.html",
+      "id": 10932,
+      "title": "Raskin is always the first guy to pick a fight, but his fiery side helps Rangers, says Rommens",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/raskin-is-always-the-first-guy-to-pick-a-fight-but-his-fiery-side-10932.html",
       "category": "General"
     },
     {
-      "id": 10592,
-      "title": "Chelsea Confidential: Revealed - Enzo Fernandez agreed upcoming Blues deal before U-turn to join Man City, Xabi Alonso in hunt for £85m winger and the loan shake-up planned for January",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/chelsea-confidential-revealed-enzo-fernandez-agreed-upcoming-blue-10592.html",
+      "id": 10931,
+      "title": "Meet the man controlling Man United's most important transfer window in decades: Christopher Vivell can 'see talent', but had friction with Jason Wilcox, has 'thrown his toys out of the pram' and has a patchy record at Old Trafford - can he save them?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/meet-the-man-controlling-man-uniteds-most-important-transfer-wind-10931.html",
       "category": "General"
     },
     {
-      "id": 10591,
-      "title": "How Man Utd youngsters can help first-team situation",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/how-man-utd-youngsters-can-help-first-team-situation-10591.html",
+      "id": 10930,
+      "title": "Breaking: Omonia Nicosia 2 Celtic 3 PLAYER RATINGS: Which player received a confidence boost? Who had an unforgivable blunder? And who doesn't look the force of old?",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-omonia-nicosia-2-celtic-3-player-ratings-which-player-re-10930.html",
       "category": "General"
     },
     {
-      "id": 10590,
-      "title": "The inside story of football's 'ultimate bromance' between Cole Palmer and Morgan Rogers after Mayfair hotel row: Inseparable since the age of 14, identical goal celebrations and 'non-stop phone calls'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-inside-story-of-footballs-ultimate-bromance-between-cole-palm-10590.html",
-      "category": "Gadgets"
+      "id": 10929,
+      "title": "OMONIA NICOSIA 2 CELTIC 3 Hogh ends 17-game drought with dramatic late penalty winner",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/omonia-nicosia-2-celtic-3-hogh-ends-17-game-drought-with-dramatic-10929.html",
+      "category": "General"
     },
     {
-      "id": 10589,
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/from-man-utd-exit-to-a-good-moment-what-amorim-did-next-10589.html",
+      "id": 10928,
+      "title": "Hogh dares wins! O'Neill salutes £11m striker after Dane ends his 17-game drought with penalty winner",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hogh-dares-wins-oneill-salutes-11m-striker-after-dane-ends-his-17-10928.html",
+      "category": "General"
+    },
+    {
+      "id": 10927,
+      "title": "Bournemouth stunned as perfect European campaign comes to an end after Marco Rose's changes prove costly, Brighton's problems rear their head in Monaco draw and Crystal Palace's top-eight hopes suffer blow",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bournemouth-stunned-as-perfect-european-campaign-comes-to-an-end--10927.html",
+      "category": "General"
+    },
+    {
+      "id": 10926,
+      "title": "Hearts 1 Borac 0: McPake is the last action hero as Gorgie men keep their Euro dream alive",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hearts-1-borac-0-mcpake-is-the-last-action-hero-as-gorgie-men-kee-10926.html",
+      "category": "General"
+    },
+    {
+      "id": 10925,
+      "title": "'I have friends in my hometown who never came back': Brentford's Ukrainian star YEHOR YARMOLIUK on fleeing Russian bombs and going from 'starstruck' to beating the Premier League's best",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-have-friends-in-my-hometown-who-never-came-back-brentfords-ukra-10925.html",
       "category": "General"
     }
   ]
