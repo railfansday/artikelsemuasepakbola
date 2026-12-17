@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-16T20:39:55.761565",
-  "totalArticles": 1336,
+  "generatedAt": "2026-12-17T04:01:49.139565",
+  "totalArticles": 1228,
   "categoryBreakdown": {
-    "Business & Policy": 20,
-    "General": 1266,
-    "EV & Auto": 5,
+    "General": 1161,
+    "Business & Policy": 18,
     "Gadgets": 41,
-    "AI & Tech": 4
+    "EV & Auto": 5,
+    "AI & Tech": 3
   },
   "topSources": {
-    "Co": 208,
     "Yahoo": 192,
+    "Co": 181,
     "Dailymail": 165,
-    "Talksport": 131,
-    "Football365": 103,
+    "Talksport": 115,
     "90min": 90,
-    "Bulinews": 78,
-    "Skysports": 70,
-    "Theguardian": 70,
-    "Football-italia": 66
+    "Football365": 76,
+    "Skysports": 67,
+    "Theguardian": 64,
+    "Fourfourtwo": 63,
+    "Football-italia": 58
   },
   "latestHeadlines": [
     {
-      "id": 10934,
-      "title": "Latest Update: Liverpool Confidential: Inside the Ryan Gravenberch injury mystery, tug of war over wonderkid Luca Eden, and how Reds' gambles in the transfer market are hurting Andoni Iraola",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-liverpool-confidential-inside-the-ryan-gravenberch--10934.html",
+      "id": 11162,
+      "title": "Tech Report: Lancashire FA's former head of safeguarding charged with making 47 indecent images of children",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-lancashire-fas-former-head-of-safeguarding-charged-wi-11162.html",
+      "category": "General"
+    },
+    {
+      "id": 11161,
+      "title": "The truth about THAT Emiliano Martinez interview: Internet sleuths prove he DID call 'horrible' Birmingham a 'cemetery' - after Chelsea star accused 'liars' of twisting his words",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-truth-about-that-emiliano-martinez-interview-internet-sleuths-11161.html",
+      "category": "General"
+    },
+    {
+      "id": 11160,
+      "title": "The £5m out-of-office Christmas Party! 'Gutted' Michael Carrick takes his sacked Man United backroom team out for a miserable-looking £65-a-head lunch after his true feelings were revealed",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-5m-out-of-office-christmas-party-gutted-michael-carrick-takes-11160.html",
+      "category": "General"
+    },
+    {
+      "id": 11159,
+      "title": "Rangers star Dan Neil reveals Wembley lessons he hopes will inspire Hampden glory as he eyes another trophy triumph",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-star-dan-neil-reveals-wembley-lessons-he-hopes-will-inspi-11159.html",
+      "category": "General"
+    },
+    {
+      "id": 11158,
+      "title": "Mauricio Pochettino warns Man United star he will have to buy the team dinner after missing meeting - while Frank Lampard reveals Coventry are sending dossier to Premier League over protest chaos",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mauricio-pochettino-warns-man-united-star-he-will-have-to-buy-the-11158.html",
+      "category": "General"
+    },
+    {
+      "id": 11157,
+      "title": "Donald Trump 'ordered Gianni Infantino to sack top FIFA official' who was part of 2026 World Cup committee and received £320,000 pay-off",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/donald-trump-ordered-gianni-infantino-to-sack-top-fifa-official-w-11157.html",
       "category": "Business & Policy"
     },
     {
-      "id": 10933,
-      "title": "Arsenal transfer briefing: The eight forwards on January shortlist from £50m Morocco winger to AC Milan breakout star and Shakhtar's Brazil duo - and why going back for Vinicius Junior is off the table",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/arsenal-transfer-briefing-the-eight-forwards-on-january-shortlist-10933.html",
+      "id": 11156,
+      "title": "Breaking: Women's World Cup 2027 draw REVEALED: USA handed 'group of death' for star-studded tournament in Brazil",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-womens-world-cup-2027-draw-revealed-usa-handed-group-of--11156.html",
       "category": "General"
     },
     {
-      "id": 10932,
-      "title": "Raskin is always the first guy to pick a fight, but his fiery side helps Rangers, says Rommens",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/raskin-is-always-the-first-guy-to-pick-a-fight-but-his-fiery-side-10932.html",
+      "id": 11155,
+      "title": "Netflix 'seals eye-watering deal to broadcast the World Cup' in huge blow to traditional major-name rivals",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/netflix-seals-eye-watering-deal-to-broadcast-the-world-cup-in-hug-11155.html",
       "category": "General"
     },
     {
-      "id": 10931,
-      "title": "Meet the man controlling Man United's most important transfer window in decades: Christopher Vivell can 'see talent', but had friction with Jason Wilcox, has 'thrown his toys out of the pram' and has a patchy record at Old Trafford - can he save them?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/meet-the-man-controlling-man-uniteds-most-important-transfer-wind-10931.html",
+      "id": 11154,
+      "title": "Latest Update: Uncertainty between the sticks adds to Celtic's challenges",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-uncertainty-between-the-sticks-adds-to-celtics-chal-11154.html",
       "category": "General"
     },
     {
-      "id": 10930,
-      "title": "Breaking: Omonia Nicosia 2 Celtic 3 PLAYER RATINGS: Which player received a confidence boost? Who had an unforgivable blunder? And who doesn't look the force of old?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-omonia-nicosia-2-celtic-3-player-ratings-which-player-re-10930.html",
-      "category": "General"
-    },
-    {
-      "id": 10929,
-      "title": "OMONIA NICOSIA 2 CELTIC 3 Hogh ends 17-game drought with dramatic late penalty winner",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/omonia-nicosia-2-celtic-3-hogh-ends-17-game-drought-with-dramatic-10929.html",
-      "category": "General"
-    },
-    {
-      "id": 10928,
-      "title": "Hogh dares wins! O'Neill salutes £11m striker after Dane ends his 17-game drought with penalty winner",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hogh-dares-wins-oneill-salutes-11m-striker-after-dane-ends-his-17-10928.html",
-      "category": "General"
-    },
-    {
-      "id": 10927,
-      "title": "Bournemouth stunned as perfect European campaign comes to an end after Marco Rose's changes prove costly, Brighton's problems rear their head in Monaco draw and Crystal Palace's top-eight hopes suffer blow",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bournemouth-stunned-as-perfect-european-campaign-comes-to-an-end--10927.html",
-      "category": "General"
-    },
-    {
-      "id": 10926,
-      "title": "Hearts 1 Borac 0: McPake is the last action hero as Gorgie men keep their Euro dream alive",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hearts-1-borac-0-mcpake-is-the-last-action-hero-as-gorgie-men-kee-10926.html",
-      "category": "General"
-    },
-    {
-      "id": 10925,
-      "title": "'I have friends in my hometown who never came back': Brentford's Ukrainian star YEHOR YARMOLIUK on fleeing Russian bombs and going from 'starstruck' to beating the Premier League's best",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-have-friends-in-my-hometown-who-never-came-back-brentfords-ukra-10925.html",
+      "id": 11153,
+      "title": "Pocognoli HAS to start McPake and double-header with group minnows gives him the perfect Scotland opportunity",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/pocognoli-has-to-start-mcpake-and-double-header-with-group-minnow-11153.html",
       "category": "General"
     }
   ]
