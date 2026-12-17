@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-17T12:09:40.660517",
-  "totalArticles": 1240,
+  "generatedAt": "2026-12-17T21:40:26.277541",
+  "totalArticles": 1328,
   "categoryBreakdown": {
-    "General": 1178,
-    "Business & Policy": 18,
-    "EV & Auto": 5,
-    "Gadgets": 36,
-    "AI & Tech": 3
+    "General": 1262,
+    "Gadgets": 37,
+    "Business & Policy": 21,
+    "AI & Tech": 3,
+    "EV & Auto": 5
   },
   "topSources": {
-    "Yahoo": 217,
-    "Co": 184,
-    "Dailymail": 168,
-    "Talksport": 107,
+    "Yahoo": 235,
+    "Co": 197,
+    "Dailymail": 169,
+    "Talksport": 121,
     "90min": 90,
-    "Theguardian": 68,
-    "Bulinews": 65,
-    "Football365": 63,
-    "Skysports": 62,
-    "Football-italia": 58
+    "Theguardian": 74,
+    "Skysports": 73,
+    "Football365": 68,
+    "Football-italia": 67,
+    "Bulinews": 63
   },
   "latestHeadlines": [
     {
-      "id": 11402,
-      "title": "1.FC Magdeburg initiate negotiations to extend coach Petrik Sander's contract",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/1fc-magdeburg-initiate-negotiations-to-extend-coach-petrik-sander-11402.html",
+      "id": 11730,
+      "title": "Man City vs Chelsea combined XI: Blues boo boy gets a chance in defence, Enzo Fernandez is snubbed and there is NO room for Cole Palmer - stats boffins reveal who makes the cut",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-city-vs-chelsea-combined-xi-blues-boo-boy-gets-a-chance-in-de-11730.html",
       "category": "General"
     },
     {
-      "id": 11401,
-      "title": "FC Augsburg trio struggling ahead of visit of SC Paderborn",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fc-augsburg-trio-struggling-ahead-of-visit-of-sc-paderborn-11401.html",
+      "id": 11729,
+      "title": "The secrets behind Jude Bellingham's incredible season: England star's match-winning displays are powered by FOUR meals a day, three snacks and nine hours of sleep",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-secrets-behind-jude-bellinghams-incredible-season-england-sta-11729.html",
       "category": "General"
     },
     {
-      "id": 11400,
-      "title": "'They're like big BABIES': Wayne Rooney lets rip at Man United flops amid former club's relegation nightmare - and names the four stars who must leave",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/theyre-like-big-babies-wayne-rooney-lets-rip-at-man-united-flops--11400.html",
+      "id": 11728,
+      "title": "Rangers boss Derek McInnes reveals heartbreak of being dropped by Walter Smith for League Cup final as he prepares for Hibs showdown",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-boss-derek-mcinnes-reveals-heartbreak-of-being-dropped-by-11728.html",
       "category": "General"
     },
     {
-      "id": 11399,
-      "title": "Tech Report: Jimmy Bullard's on-pitch dressing down, Wayne Rooney's knockout blow and Jamie Vardy being the ultimate wind-up merchant: After Hull City's mask antics - our experts pick their all-time favourite football celebrations",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-jimmy-bullards-on-pitch-dressing-down-wayne-rooneys-k-11399.html",
+      "id": 11727,
+      "title": "Hibs icon Lewis is praying old pal Boyle can join him as a double legend",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hibs-icon-lewis-is-praying-old-pal-boyle-can-join-him-as-a-double-11727.html",
       "category": "General"
     },
     {
-      "id": 11398,
-      "title": "Fábio Vieira rumoured to lose his starting berth as HSV take on Elversberg",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fbio-vieira-rumoured-to-lose-his-starting-berth-as-hsv-take-on-el-11398.html",
+      "id": 11726,
+      "title": "'I am part of the club too, no?': Mauricio Pochettino calls for a say in Man United's hunt for a fresh sporting director - with former Spurs ally Paul Mitchell in race to replace Jason Wilcox",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-am-part-of-the-club-too-no-mauricio-pochettino-calls-for-a-say--11726.html",
       "category": "General"
     },
     {
-      "id": 11397,
-      "title": "Shockwaves at Dundee as Steven Pressley walks out as manager",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/shockwaves-at-dundee-as-steven-pressley-walks-out-as-manager-11397.html",
+      "id": 11725,
+      "title": "Cole Palmer's girlfriend Olivia Holder travels to Manchester to watch Chelsea star and close friend Morgan Rogers START against Man City - days after 5am Mayfair hotel bust-up",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/cole-palmers-girlfriend-olivia-holder-travels-to-manchester-to-wa-11725.html",
+      "category": "Gadgets"
+    },
+    {
+      "id": 11724,
+      "title": "Indecisive and ineffective Liverpool show why they are ill-equipped to take up the title fight as Andoni Iraola's side play out goalless draw with Leeds, writes NATHAN SALT",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/indecisive-and-ineffective-liverpool-show-why-they-are-ill-equipp-11724.html",
       "category": "General"
     },
     {
-      "id": 11396,
-      "title": "UEFA Women's Champions League: Bayern turn the tables on Barcelona with 4-2 win",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/uefa-womens-champions-league-bayern-turn-the-tables-on-barcelona--11396.html",
+      "id": 11723,
+      "title": "Mouloua fluffs his line as Falkirk and Aberdeen draw a blank",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mouloua-fluffs-his-line-as-falkirk-and-aberdeen-draw-a-blank-11723.html",
       "category": "General"
     },
     {
-      "id": 11395,
-      "title": "Steven Pressley can leave Dundee with his head held high and as one of the most genuine figures in Scottish football",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/steven-pressley-can-leave-dundee-with-his-head-held-high-and-as-o-11395.html",
+      "id": 11722,
+      "title": "Rangers boss Derek McInnes admits he must win League Cup final against Hibs to prove he is the right man for Ibrox job",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-boss-derek-mcinnes-admits-he-must-win-league-cup-final-ag-11722.html",
       "category": "General"
     },
     {
-      "id": 11394,
-      "title": "Pyro problem shows no signs of abating",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/pyro-problem-shows-no-signs-of-abating-11394.html",
-      "category": "General"
-    },
-    {
-      "id": 11393,
-      "title": "Tech Report: Bayern Munich vs Werder Bremen preview: Two German giants in need of a result",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-bayern-munich-vs-werder-bremen-preview-two-german-gia-11393.html",
+      "id": 11721,
+      "title": "Gary O'Neil's Ipswich future hangs by a thread after Newcastle score THREE goals in opening 10 minutes as Tractor Boys drop into relegation zone and furious fans turn on boss",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/gary-oneils-ipswich-future-hangs-by-a-thread-after-newcastle-scor-11721.html",
       "category": "General"
     }
   ]
