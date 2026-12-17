@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-17T04:01:49.139565",
-  "totalArticles": 1228,
+  "generatedAt": "2026-12-17T12:09:40.660517",
+  "totalArticles": 1240,
   "categoryBreakdown": {
-    "General": 1161,
+    "General": 1178,
     "Business & Policy": 18,
-    "Gadgets": 41,
     "EV & Auto": 5,
+    "Gadgets": 36,
     "AI & Tech": 3
   },
   "topSources": {
-    "Yahoo": 192,
-    "Co": 181,
-    "Dailymail": 165,
-    "Talksport": 115,
+    "Yahoo": 217,
+    "Co": 184,
+    "Dailymail": 168,
+    "Talksport": 107,
     "90min": 90,
-    "Football365": 76,
-    "Skysports": 67,
-    "Theguardian": 64,
-    "Fourfourtwo": 63,
+    "Theguardian": 68,
+    "Bulinews": 65,
+    "Football365": 63,
+    "Skysports": 62,
     "Football-italia": 58
   },
   "latestHeadlines": [
     {
-      "id": 11162,
-      "title": "Tech Report: Lancashire FA's former head of safeguarding charged with making 47 indecent images of children",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-lancashire-fas-former-head-of-safeguarding-charged-wi-11162.html",
+      "id": 11402,
+      "title": "1.FC Magdeburg initiate negotiations to extend coach Petrik Sander's contract",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/1fc-magdeburg-initiate-negotiations-to-extend-coach-petrik-sander-11402.html",
       "category": "General"
     },
     {
-      "id": 11161,
-      "title": "The truth about THAT Emiliano Martinez interview: Internet sleuths prove he DID call 'horrible' Birmingham a 'cemetery' - after Chelsea star accused 'liars' of twisting his words",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-truth-about-that-emiliano-martinez-interview-internet-sleuths-11161.html",
+      "id": 11401,
+      "title": "FC Augsburg trio struggling ahead of visit of SC Paderborn",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fc-augsburg-trio-struggling-ahead-of-visit-of-sc-paderborn-11401.html",
       "category": "General"
     },
     {
-      "id": 11160,
-      "title": "The £5m out-of-office Christmas Party! 'Gutted' Michael Carrick takes his sacked Man United backroom team out for a miserable-looking £65-a-head lunch after his true feelings were revealed",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-5m-out-of-office-christmas-party-gutted-michael-carrick-takes-11160.html",
+      "id": 11400,
+      "title": "'They're like big BABIES': Wayne Rooney lets rip at Man United flops amid former club's relegation nightmare - and names the four stars who must leave",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/theyre-like-big-babies-wayne-rooney-lets-rip-at-man-united-flops--11400.html",
       "category": "General"
     },
     {
-      "id": 11159,
-      "title": "Rangers star Dan Neil reveals Wembley lessons he hopes will inspire Hampden glory as he eyes another trophy triumph",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-star-dan-neil-reveals-wembley-lessons-he-hopes-will-inspi-11159.html",
+      "id": 11399,
+      "title": "Tech Report: Jimmy Bullard's on-pitch dressing down, Wayne Rooney's knockout blow and Jamie Vardy being the ultimate wind-up merchant: After Hull City's mask antics - our experts pick their all-time favourite football celebrations",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-jimmy-bullards-on-pitch-dressing-down-wayne-rooneys-k-11399.html",
       "category": "General"
     },
     {
-      "id": 11158,
-      "title": "Mauricio Pochettino warns Man United star he will have to buy the team dinner after missing meeting - while Frank Lampard reveals Coventry are sending dossier to Premier League over protest chaos",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mauricio-pochettino-warns-man-united-star-he-will-have-to-buy-the-11158.html",
+      "id": 11398,
+      "title": "Fábio Vieira rumoured to lose his starting berth as HSV take on Elversberg",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/fbio-vieira-rumoured-to-lose-his-starting-berth-as-hsv-take-on-el-11398.html",
       "category": "General"
     },
     {
-      "id": 11157,
-      "title": "Donald Trump 'ordered Gianni Infantino to sack top FIFA official' who was part of 2026 World Cup committee and received £320,000 pay-off",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/donald-trump-ordered-gianni-infantino-to-sack-top-fifa-official-w-11157.html",
-      "category": "Business & Policy"
-    },
-    {
-      "id": 11156,
-      "title": "Breaking: Women's World Cup 2027 draw REVEALED: USA handed 'group of death' for star-studded tournament in Brazil",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/breaking-womens-world-cup-2027-draw-revealed-usa-handed-group-of--11156.html",
+      "id": 11397,
+      "title": "Shockwaves at Dundee as Steven Pressley walks out as manager",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/shockwaves-at-dundee-as-steven-pressley-walks-out-as-manager-11397.html",
       "category": "General"
     },
     {
-      "id": 11155,
-      "title": "Netflix 'seals eye-watering deal to broadcast the World Cup' in huge blow to traditional major-name rivals",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/netflix-seals-eye-watering-deal-to-broadcast-the-world-cup-in-hug-11155.html",
+      "id": 11396,
+      "title": "UEFA Women's Champions League: Bayern turn the tables on Barcelona with 4-2 win",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/uefa-womens-champions-league-bayern-turn-the-tables-on-barcelona--11396.html",
       "category": "General"
     },
     {
-      "id": 11154,
-      "title": "Latest Update: Uncertainty between the sticks adds to Celtic's challenges",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-uncertainty-between-the-sticks-adds-to-celtics-chal-11154.html",
+      "id": 11395,
+      "title": "Steven Pressley can leave Dundee with his head held high and as one of the most genuine figures in Scottish football",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/steven-pressley-can-leave-dundee-with-his-head-held-high-and-as-o-11395.html",
       "category": "General"
     },
     {
-      "id": 11153,
-      "title": "Pocognoli HAS to start McPake and double-header with group minnows gives him the perfect Scotland opportunity",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/pocognoli-has-to-start-mcpake-and-double-header-with-group-minnow-11153.html",
+      "id": 11394,
+      "title": "Pyro problem shows no signs of abating",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/pyro-problem-shows-no-signs-of-abating-11394.html",
+      "category": "General"
+    },
+    {
+      "id": 11393,
+      "title": "Tech Report: Bayern Munich vs Werder Bremen preview: Two German giants in need of a result",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-bayern-munich-vs-werder-bremen-preview-two-german-gia-11393.html",
       "category": "General"
     }
   ]
