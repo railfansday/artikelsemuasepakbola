@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-18T03:23:59.401710",
-  "totalArticles": 1224,
+  "generatedAt": "2026-12-18T11:50:26.559136",
+  "totalArticles": 1236,
   "categoryBreakdown": {
-    "General": 1177,
-    "Gadgets": 22,
-    "EV & Auto": 5,
-    "Business & Policy": 18,
+    "General": 1188,
+    "EV & Auto": 4,
+    "Gadgets": 25,
+    "Business & Policy": 17,
     "AI & Tech": 2
   },
   "topSources": {
-    "Yahoo": 221,
-    "Co": 173,
-    "Dailymail": 168,
-    "Talksport": 118,
+    "Yahoo": 231,
+    "Co": 182,
+    "Dailymail": 164,
+    "Talksport": 115,
     "90min": 90,
-    "Theguardian": 67,
-    "Skysports": 65,
-    "Football-italia": 59,
-    "Football365": 54,
-    "Fourfourtwo": 52
+    "Theguardian": 72,
+    "Football365": 64,
+    "Skysports": 62,
+    "Bulinews": 53,
+    "Fourfourtwo": 49
   },
   "latestHeadlines": [
     {
-      "id": 11954,
-      "title": "Soccer player, 15, dies after 'medical emergency' during game as local community left at 'loss for words'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/soccer-player-15-dies-after-medical-emergency-during-game-as-loca-11954.html",
+      "id": 12190,
+      "title": "Karl ends Bayern training abruptly ahead of Werder Bremen clash",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/karl-ends-bayern-training-abruptly-ahead-of-werder-bremen-clash-12190.html",
       "category": "General"
     },
     {
-      "id": 11953,
-      "title": "Enzo Maresca must fill the shoes of the great Pep Guardiola at Man City while simultaneously being the club's public face in the wake of a guilty Premier League verdict - no wonder his project is so hard to assess, writes JACK GAUGHAN",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/enzo-maresca-must-fill-the-shoes-of-the-great-pep-guardiola-at-ma-11953.html",
+      "id": 12189,
+      "title": "Latest Update: Schuster \"confident\" Matanović makes recovery as Freiburg face Stuttgart",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-schuster-confident-matanovi-makes-recovery-as-freib-12189.html",
       "category": "General"
     },
     {
-      "id": 11952,
-      "title": "Latest Update: Richie Benaud's magic, Clive Tyldesley's Man United foreshadowing, and the best of the darts: Our experts pick their favourite sport commentary lines after legendary BBC rugby commentator Ian Robertson dies at 81",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-richie-benauds-magic-clive-tyldesleys-man-united-fo-11952.html",
+      "id": 12188,
+      "title": "Confirmed UEFA Women’s Champions League Lineups: Bayern Munich vs. Barcelona",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/confirmed-uefa-womens-champions-league-lineups-bayern-munich-vs-b-12188.html",
       "category": "General"
     },
     {
-      "id": 11951,
-      "title": "Bryan Robson's stark relegation warning to Man United stars: Club legend insists Reds ARE in a dogfight - as he reveals secret treasure trove of forgotten memorabilia",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bryan-robsons-stark-relegation-warning-to-man-united-stars-club-l-11951.html",
+      "id": 12187,
+      "title": "SC Freiburg end the league phase with a routine three points",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/sc-freiburg-end-the-league-phase-with-a-routine-three-points-12187.html",
       "category": "General"
     },
     {
-      "id": 11950,
-      "title": "Gary Neville's harsh criticism of Chelsea pair Cole Palmer and Morgan Rogers was RIGHT, writes KIERAN GILL - if you're going to pretend you're locked up, you should be locked in on the pitch",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/gary-nevilles-harsh-criticism-of-chelsea-pair-cole-palmer-and-mor-11950.html",
+      "id": 12186,
+      "title": "Matthäus: Bayern signing Lewandowski would create \"unrest and headlines\"",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/matthus-bayern-signing-lewandowski-would-create-unrest-and-headli-12186.html",
       "category": "General"
     },
     {
-      "id": 11949,
-      "title": "Aston Villa superfan Prince William reveals he secretly watches matches on his phone while Prince George plays football - and often misses his son's goals because he's glued to his screen!",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aston-villa-superfan-prince-william-reveals-he-secretly-watches-m-11949.html",
-      "category": "Gadgets"
-    },
-    {
-      "id": 11948,
-      "title": "Rangers midfielder Dan Neil ruled out for two months with broken collarbone",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-midfielder-dan-neil-ruled-out-for-two-months-with-broken--11948.html",
+      "id": 12185,
+      "title": "Mainz striker Phillip Tietz approached by Polish national team",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mainz-striker-phillip-tietz-approached-by-polish-national-team-12185.html",
       "category": "General"
     },
     {
-      "id": 11947,
-      "title": "Latest Update: 'It will live with me forever': Revealed - the secrets of how Fleetwood beat Arsenal, from 'a job and a half' to why they targeted Martin Zubimendi and their penalty training, as they bid to take down Everton",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-it-will-live-with-me-forever-revealed-the-secrets-o-11947.html",
+      "id": 12184,
+      "title": "Chelsea's Jordan Henderson rapped for speeding on his way to a Premier League match in £126,000 Range Rover... just days after England team-mate Jordan Pickford was hit with £86,000 fine for careless driving",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/chelseas-jordan-henderson-rapped-for-speeding-on-his-way-to-a-pre-12184.html",
       "category": "General"
     },
     {
-      "id": 11946,
-      "title": "Inside Arsenal's No 9 project: The exciting three signings that have transformed their academy's striker department, including a Harry Kane clone - and how Hale End shift will be mirrored in Mikel Arteta's first team",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/inside-arsenals-no-9-project-the-exciting-three-signings-that-hav-11946.html",
+      "id": 12183,
+      "title": "Bayern bosses had \"heated\" dispute over appointing Niko Kovač as coach in 2018",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bayern-bosses-had-heated-dispute-over-appointing-niko-kova-as-coa-12183.html",
       "category": "General"
     },
     {
-      "id": 11945,
-      "title": "David Sullivan faces further sexual misconduct claims as 12 more women come forward with allegations against West Ham co-owner",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/david-sullivan-faces-further-sexual-misconduct-claims-as-12-more--11945.html",
+      "id": 12182,
+      "title": "Latest Update: Dreadfully dull Aberdeen are in dire need of drastic change if latest boss Mario Frick is to fashion a resurgence",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-dreadfully-dull-aberdeen-are-in-dire-need-of-drasti-12182.html",
+      "category": "General"
+    },
+    {
+      "id": 12181,
+      "title": "Tech Report: Inside the latest life of US soccer icon Alex Morgan: Mom of three's pointed response on Emma Hayes, why her proudest achievement isn't her two World Cups... and what happens next",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-inside-the-latest-life-of-us-soccer-icon-alex-morgan--12181.html",
       "category": "General"
     }
   ]
