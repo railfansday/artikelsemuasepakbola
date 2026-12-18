@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-17T21:40:26.277541",
-  "totalArticles": 1328,
+  "generatedAt": "2026-12-18T03:23:59.401710",
+  "totalArticles": 1224,
   "categoryBreakdown": {
-    "General": 1262,
-    "Gadgets": 37,
-    "Business & Policy": 21,
-    "AI & Tech": 3,
-    "EV & Auto": 5
+    "General": 1177,
+    "Gadgets": 22,
+    "EV & Auto": 5,
+    "Business & Policy": 18,
+    "AI & Tech": 2
   },
   "topSources": {
-    "Yahoo": 235,
-    "Co": 197,
-    "Dailymail": 169,
-    "Talksport": 121,
+    "Yahoo": 221,
+    "Co": 173,
+    "Dailymail": 168,
+    "Talksport": 118,
     "90min": 90,
-    "Theguardian": 74,
-    "Skysports": 73,
-    "Football365": 68,
-    "Football-italia": 67,
-    "Bulinews": 63
+    "Theguardian": 67,
+    "Skysports": 65,
+    "Football-italia": 59,
+    "Football365": 54,
+    "Fourfourtwo": 52
   },
   "latestHeadlines": [
     {
-      "id": 11730,
-      "title": "Man City vs Chelsea combined XI: Blues boo boy gets a chance in defence, Enzo Fernandez is snubbed and there is NO room for Cole Palmer - stats boffins reveal who makes the cut",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/man-city-vs-chelsea-combined-xi-blues-boo-boy-gets-a-chance-in-de-11730.html",
+      "id": 11954,
+      "title": "Soccer player, 15, dies after 'medical emergency' during game as local community left at 'loss for words'",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/soccer-player-15-dies-after-medical-emergency-during-game-as-loca-11954.html",
       "category": "General"
     },
     {
-      "id": 11729,
-      "title": "The secrets behind Jude Bellingham's incredible season: England star's match-winning displays are powered by FOUR meals a day, three snacks and nine hours of sleep",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/the-secrets-behind-jude-bellinghams-incredible-season-england-sta-11729.html",
+      "id": 11953,
+      "title": "Enzo Maresca must fill the shoes of the great Pep Guardiola at Man City while simultaneously being the club's public face in the wake of a guilty Premier League verdict - no wonder his project is so hard to assess, writes JACK GAUGHAN",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/enzo-maresca-must-fill-the-shoes-of-the-great-pep-guardiola-at-ma-11953.html",
       "category": "General"
     },
     {
-      "id": 11728,
-      "title": "Rangers boss Derek McInnes reveals heartbreak of being dropped by Walter Smith for League Cup final as he prepares for Hibs showdown",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-boss-derek-mcinnes-reveals-heartbreak-of-being-dropped-by-11728.html",
+      "id": 11952,
+      "title": "Latest Update: Richie Benaud's magic, Clive Tyldesley's Man United foreshadowing, and the best of the darts: Our experts pick their favourite sport commentary lines after legendary BBC rugby commentator Ian Robertson dies at 81",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-richie-benauds-magic-clive-tyldesleys-man-united-fo-11952.html",
       "category": "General"
     },
     {
-      "id": 11727,
-      "title": "Hibs icon Lewis is praying old pal Boyle can join him as a double legend",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/hibs-icon-lewis-is-praying-old-pal-boyle-can-join-him-as-a-double-11727.html",
+      "id": 11951,
+      "title": "Bryan Robson's stark relegation warning to Man United stars: Club legend insists Reds ARE in a dogfight - as he reveals secret treasure trove of forgotten memorabilia",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/bryan-robsons-stark-relegation-warning-to-man-united-stars-club-l-11951.html",
       "category": "General"
     },
     {
-      "id": 11726,
-      "title": "'I am part of the club too, no?': Mauricio Pochettino calls for a say in Man United's hunt for a fresh sporting director - with former Spurs ally Paul Mitchell in race to replace Jason Wilcox",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/i-am-part-of-the-club-too-no-mauricio-pochettino-calls-for-a-say--11726.html",
+      "id": 11950,
+      "title": "Gary Neville's harsh criticism of Chelsea pair Cole Palmer and Morgan Rogers was RIGHT, writes KIERAN GILL - if you're going to pretend you're locked up, you should be locked in on the pitch",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/gary-nevilles-harsh-criticism-of-chelsea-pair-cole-palmer-and-mor-11950.html",
       "category": "General"
     },
     {
-      "id": 11725,
-      "title": "Cole Palmer's girlfriend Olivia Holder travels to Manchester to watch Chelsea star and close friend Morgan Rogers START against Man City - days after 5am Mayfair hotel bust-up",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/cole-palmers-girlfriend-olivia-holder-travels-to-manchester-to-wa-11725.html",
+      "id": 11949,
+      "title": "Aston Villa superfan Prince William reveals he secretly watches matches on his phone while Prince George plays football - and often misses his son's goals because he's glued to his screen!",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/aston-villa-superfan-prince-william-reveals-he-secretly-watches-m-11949.html",
       "category": "Gadgets"
     },
     {
-      "id": 11724,
-      "title": "Indecisive and ineffective Liverpool show why they are ill-equipped to take up the title fight as Andoni Iraola's side play out goalless draw with Leeds, writes NATHAN SALT",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/indecisive-and-ineffective-liverpool-show-why-they-are-ill-equipp-11724.html",
+      "id": 11948,
+      "title": "Rangers midfielder Dan Neil ruled out for two months with broken collarbone",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-midfielder-dan-neil-ruled-out-for-two-months-with-broken--11948.html",
       "category": "General"
     },
     {
-      "id": 11723,
-      "title": "Mouloua fluffs his line as Falkirk and Aberdeen draw a blank",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/mouloua-fluffs-his-line-as-falkirk-and-aberdeen-draw-a-blank-11723.html",
+      "id": 11947,
+      "title": "Latest Update: 'It will live with me forever': Revealed - the secrets of how Fleetwood beat Arsenal, from 'a job and a half' to why they targeted Martin Zubimendi and their penalty training, as they bid to take down Everton",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/latest-update-it-will-live-with-me-forever-revealed-the-secrets-o-11947.html",
       "category": "General"
     },
     {
-      "id": 11722,
-      "title": "Rangers boss Derek McInnes admits he must win League Cup final against Hibs to prove he is the right man for Ibrox job",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-boss-derek-mcinnes-admits-he-must-win-league-cup-final-ag-11722.html",
+      "id": 11946,
+      "title": "Inside Arsenal's No 9 project: The exciting three signings that have transformed their academy's striker department, including a Harry Kane clone - and how Hale End shift will be mirrored in Mikel Arteta's first team",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/inside-arsenals-no-9-project-the-exciting-three-signings-that-hav-11946.html",
       "category": "General"
     },
     {
-      "id": 11721,
-      "title": "Gary O'Neil's Ipswich future hangs by a thread after Newcastle score THREE goals in opening 10 minutes as Tractor Boys drop into relegation zone and furious fans turn on boss",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/gary-oneils-ipswich-future-hangs-by-a-thread-after-newcastle-scor-11721.html",
+      "id": 11945,
+      "title": "David Sullivan faces further sexual misconduct claims as 12 more women come forward with allegations against West Ham co-owner",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/david-sullivan-faces-further-sexual-misconduct-claims-as-12-more--11945.html",
       "category": "General"
     }
   ]
