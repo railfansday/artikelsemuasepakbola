@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-19T03:17:33.685679",
-  "totalArticles": 1130,
+  "generatedAt": "2026-12-19T11:18:34.742156",
+  "totalArticles": 1170,
   "categoryBreakdown": {
-    "General": 1078,
+    "General": 1116,
+    "Gadgets": 32,
+    "Business & Policy": 17,
     "AI & Tech": 2,
-    "Gadgets": 28,
-    "Business & Policy": 19,
     "EV & Auto": 3
   },
   "topSources": {
-    "Yahoo": 215,
-    "Dailymail": 160,
-    "Co": 155,
-    "Talksport": 107,
+    "Yahoo": 248,
+    "Co": 157,
+    "Dailymail": 149,
+    "Talksport": 108,
     "90min": 90,
-    "Theguardian": 66,
-    "Bulinews": 63,
-    "Skysports": 58,
-    "Fourfourtwo": 52,
-    "Marca": 45
+    "Theguardian": 65,
+    "Skysports": 61,
+    "Bulinews": 59,
+    "Fourfourtwo": 58,
+    "Football365": 49
   },
   "latestHeadlines": [
     {
-      "id": 12818,
-      "title": "Former Chelsea and Tottenham boss Andre Villas-Boas slapped with 30-day ban amid claims he told 'sons of b****es' rivals to 'go back to your holes'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/former-chelsea-and-tottenham-boss-andre-villas-boas-slapped-with--12818.html",
+      "id": 12988,
+      "title": "Maloney tells Hassan what he needs for Celtic future - gossip",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/maloney-tells-hassan-what-he-needs-for-celtic-future-gossip-12988.html",
       "category": "General"
     },
     {
-      "id": 12817,
-      "title": "Goalkeeper suffers horrendous gaffe just SIX seconds into cup match with comical error - but where does it rank in our top 10 howlers?",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/goalkeeper-suffers-horrendous-gaffe-just-six-seconds-into-cup-mat-12817.html",
+      "id": 12987,
+      "title": "Napoli&#8217;s Amir Rrahmani nearing exit as Besiktas close in",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/napoli8217s-amir-rrahmani-nearing-exit-as-besiktas-close-in-12987.html",
       "category": "General"
     },
     {
-      "id": 12816,
-      "title": "Dimitri Payet 'drank shots of rum before training sessions' to try and force a move away from West Ham - and was punished by Slaven Bilic after turning up 'smelling of alcohol'",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/dimitri-payet-drank-shots-of-rum-before-training-sessions-to-try--12816.html",
+      "id": 12986,
+      "title": "Nevin warns McTominay off Man Utd return - gossip",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/nevin-warns-mctominay-off-man-utd-return-gossip-12986.html",
       "category": "General"
     },
     {
-      "id": 12815,
-      "title": "Tech Report: Alan Shearer warns 'fragile' Man United WILL get relegated in alarming verdict with Premier League legend adamant strugglers are 'getting WORSE' under Mauricio Pochettino",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-alan-shearer-warns-fragile-man-united-will-get-relega-12815.html",
+      "id": 12985,
+      "title": "Tech Report: Roberto De Zerbi provides enhancement on Tottenham exile Richarlison amid Man Utd links",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-roberto-de-zerbi-provides-enhancement-on-tottenham-ex-12985.html",
       "category": "General"
     },
     {
-      "id": 12814,
-      "title": "Macclesfield on verge of US takeover - six years after rising from the dead",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/macclesfield-on-verge-of-us-takeover-six-years-after-rising-from--12814.html",
+      "id": 12984,
+      "title": "Barcelona veteran Wojciech Szczesny pokes fun at Joao Cancelo after Copa del Rey sanction",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/barcelona-veteran-wojciech-szczesny-pokes-fun-at-joao-cancelo-aft-12984.html",
       "category": "General"
     },
     {
-      "id": 12813,
-      "title": "Former England captain Paul Ince, 59, charged with attacking police officer in alleged 2.40am incident - with ex-Man United star set to face court in February",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/former-england-captain-paul-ince-59-charged-with-attacking-police-12813.html",
+      "id": 12983,
+      "title": "Lucas Vazquez talks Real Madrid&#8217;s impact, Zidane, Ancelotti and Mourinho: &#8216;They are better than last year&#8217;",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/lucas-vazquez-talks-real-madrid8217s-impact-zidane-ancelotti-and--12983.html",
       "category": "General"
     },
     {
-      "id": 12812,
-      "title": "'Grandma would ask how Sir Alex was treating me - even long after he'd retired': Ex-Man United star Ashley Young backs our Dementia Carers Together campaign after his first-hand experience of devastating effects",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/grandma-would-ask-how-sir-alex-was-treating-me-even-long-after-he-12812.html",
+      "id": 12982,
+      "title": "Vancouver Whitecaps v New England",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/vancouver-whitecaps-v-new-england-12982.html",
       "category": "General"
     },
     {
-      "id": 12811,
-      "title": "Tech Report: CHEERS WE GO! McInnes reveals Cup success has quenched Rangers' thirst for trophies",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-cheers-we-go-mcinnes-reveals-cup-success-has-quenched-12811.html",
+      "id": 12981,
+      "title": "Tech Report: Oliver Glasner gives Morgan Gibbs-White transfer stance amid Forest contract talks",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/tech-report-oliver-glasner-gives-morgan-gibbs-white-transfer-stan-12981.html",
       "category": "General"
     },
     {
-      "id": 12810,
-      "title": "Rangers seek clarification from SFA over penalty denial in League Cup final",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/rangers-seek-clarification-from-sfa-over-penalty-denial-in-league-12810.html",
-      "category": "General"
+      "id": 12980,
+      "title": "Serie A: Milan vs. Como – probable line-ups, where to watch on TV",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/serie-a-milan-vs-como-probable-line-ups-where-to-watch-on-tv-12980.html",
+      "category": "Gadgets"
     },
     {
-      "id": 12809,
-      "title": "Ollie Watkins clashes with team-mate Crysencio Summerville in furious on-pitch row after Al-Hilal's win as manager Simone Inzaghi is forced to separate feuding stars",
-      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/ollie-watkins-clashes-with-team-mate-crysencio-summerville-in-fur-12809.html",
+      "id": 12979,
+      "title": "Turkish Giant Eyes Loan Move For Arsenal Talent",
+      "url": "https://railfansday.github.io/artikelsemuasepakbola/artikel/turkish-giant-eyes-loan-move-for-arsenal-talent-12979.html",
       "category": "General"
     }
   ]
